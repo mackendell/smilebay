@@ -1,0 +1,1 @@
+<div class="g-arches">{{ range hugo.Data.signature.dentists }}{{ $i := (resources.Get (printf "img/sig/%s.jpg" .f)).Fill "640x960 webp" }}<a href="/our-doctors/{{ .s }}/"><span><img src="{{ $i.RelPermalink }}" width="640" height="960" alt="" loading="lazy"></span><strong>{{ .n }}</strong>{{ .r }}</a>{{ end }}</div>

@@ -1,0 +1,2 @@
+<section class="phero"><div class="hero-text"><h1>{{ .h }}</h1><div><p>{{ .p }}</p>{{ with .btn }}<a class="btn" href="{{ .u }}">{{ .n }}</a>{{ end }}</div></div>
+{{ with .src }}<div class="wide">{{ partial "img.html" (dict "src" . "w" 2000 "alt" $.alt "eager" true) }}</div>{{ end }}</section>

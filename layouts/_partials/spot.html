@@ -1,0 +1,1 @@
+{{ with (resources.Get (printf "img/draw/%s.png" .)).Resize "760x webp q70 drawing" }}<div class="spot"><img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy"></div>{{ end }}

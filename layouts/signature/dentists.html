@@ -1,0 +1,3 @@
+{{ define "main" }}<section class="g-top"><h1>Dentists</h1><p>Four dentists see patients at Weld Quay. Open a profile for their training and the treatments they do.</p></section>
+<section class="g-treat plain">{{ partial "g-arcade.html" . }}</section>
+<section class="g-plate">{{ partial "img.html" (dict "src" "img/hero.jpg" "w" 2400 "alt" "Four SmileBay Signature dentists at the reception desk") }}<div><h2>Who should I ask for?</h2><p>Tell us what is bothering you and we will book you with a suitable dentist. You can also ask for someone by name.</p><a class="btn" href="/signature/contact/">Book a consultation</a></div></section>{{ partial "g-info.html" . }}{{ end }}

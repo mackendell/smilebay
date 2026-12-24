@@ -1,0 +1,7 @@
+{{ define "main" }}<section class="g-top"><h1>Book a consultation</h1><p>Tell us what you need. We will call or WhatsApp you to confirm the day and time.</p></section>
+<section class="b-form"><form id="book" method="post" action="/send.php" data-help="https://wa.me/601188880188"><input type="hidden" name="site" value="signature"><div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Your name<input name="name" autocomplete="name" required></label>
+<label>Phone or WhatsApp number<input name="phone" type="tel" autocomplete="tel" required></label>
+<label>What do you need?<select name="need">{{ range slice "Dental implants" "All-on-4" "Smile makeover" "Veneers or crowns" "Invisalign" "Gum treatment" "General dentistry" "A course at the Academy" "Something else" }}<option>{{ . }}</option>{{ end }}</select></label>
+<label>Preferred day and time<input name="when" placeholder="Example: Tuesday morning"></label><label>Country, if you are visiting Penang<input name="country" autocomplete="country-name"></label>
+<label class="full">Anything else? (optional)<textarea name="msg" rows="4"></textarea></label><div class="full"><button class="btn">Send request</button><p class="sent" role="alert" hidden></p><p class="note">Your answers go to the clinic by email. The website does not keep a copy.</p></div></form></section>{{ partial "g-info.html" . }}{{ end }}
+{{ define "scripts" }}{{ partial "js.html" "form" }}{{ end }}

@@ -1,0 +1,2 @@
+{{ define "main" }}{{ $pg := .Paginate (.RegularPages.ByDate.Reverse) }}<section class="g-top"><h1>News</h1><p>Courses, events, treatment stories and team days at SmileBay Signature.</p></section>
+<section class="g-news list"><div class="posts">{{ range $pg.Pages }}{{ partial "postcard.html" . }}{{ end }}</div>{{ partial "pager.html" $pg }}</section>{{ end }}

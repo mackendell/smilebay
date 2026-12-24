@@ -1,0 +1,7 @@
+{{ define "main" }}{{ $d := .Params.doc }}{{ $m := resources.GetMatch (printf "img/doctors/%v.*" $d.id) }}
+<section class="person wrap"><div class="por">{{ $r := $m.Resize "700x webp" }}{{ if gt $m.Width $m.Height }}{{ $c := $m.Fill (printf "%dx%d top webp" (int (div $m.Height 1.25)) $m.Height) }}{{ $r = $c }}{{ end }}<img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="{{ $d.name }}" fetchpriority="high"></div>
+<div><a class="back" href="/our-doctors/">All dentists</a><h1>{{ $d.name }}</h1><p class="lead">{{ $d.full }}</p>
+<h2>Where to find {{ $d.name }}</h2><ul class="where">{{ range split $d.at ", " }}{{ $n := . }}{{ if eq . "Weld Quay" }}<li><a href="/signature/">SmileBay Signature, Weld Quay</a><a class="btn small" href="https://wa.me/601188880188" aria-label="WhatsApp SmileBay Signature">WhatsApp</a></li>{{ else }}{{ range where hugo.Data.clinics "name" $n }}<li><a href="/our-locations/{{ .slug }}/">{{ .name }}</a><a class="btn small" href="https://wa.me/{{ .wa }}" aria-label="WhatsApp {{ .name }}">WhatsApp</a></li>{{ end }}{{ end }}{{ end }}</ul>
+<h2>About</h2>{{ range $d.bio }}<p>{{ . }}</p>{{ end }}
+<h2>Training</h2><ul>{{ range $d.credentials }}<li>{{ . }}</li>{{ end }}</ul></div></section>
+{{ end }}

@@ -1,0 +1,7 @@
+{{ define "main" }}{{ $s := index hugo.Data.services .Params.group }}
+<section class="split first">{{ partial "img.html" (dict "src" $s.photo "w" 1400 "sizes" "(max-width:900px) 100vw, 50vw" "alt" $s.alt "eager" true) }}<div><h1>{{ .Title }}</h1><p>{{ $s.lead }}</p><a class="btn" href="/contact-us/">Book a visit</a></div></section>
+<section class="wrap pad"><h2>Treatments</h2><dl class="treat">{{ range $s.items }}<div id="{{ .name | anchorize }}"><dt>{{ .name }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></section>
+{{ with $s.more }}<section class="tint"><div class="wrap pad"><h2>{{ .title }}</h2><dl class="treat">{{ range .items }}<div><dt>{{ .name }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl></div></section>{{ end }}
+<section class="wrap pad"><div class="row"><h2>Read more about it</h2><a class="link" href="/category/{{ $s.cat }}/">All articles</a></div><div class="posts">{{ range first 3 (where (where site.RegularPages "Section" "blog") "Params.categories" "intersect" (slice $s.cat)) }}{{ partial "postcard.html" . }}{{ end }}</div></section>
+{{ partial "cta.html" (dict) }}
+{{ end }}

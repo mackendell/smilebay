@@ -1,0 +1,6 @@
+{{ define "main" }}<div class="walk" data-walk>
+<div class="track"><div class="stage"><canvas data-tooth="tooth" role="img" aria-label="A 3D drawing that changes to show the problem you are reading about"></canvas>{{ partial "spot.html" "tooth" }}</div></div>
+<section data-scene="tooth"><h1>Treatments</h1><p>Five areas of specialist care. If you are not sure which one you need, call us and describe the problem.</p><ul class="picks">{{ range .RegularPages }}<li><a href="#{{ path.Base .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ partial "spot.html" "tooth" }}</section>
+{{ range .RegularPages }}{{ $slug := path.Base .RelPermalink }}<section id="{{ $slug }}" data-scene="{{ $slug }}">{{ partial "spot.html" $slug }}<h2>{{ .Title }}</h2><p class="role">{{ .Params.formal }}</p><p>{{ .Params.lead }}</p>{{ range where hugo.Data.specialist.services "slug" $slug }}<ul>{{ range .items }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}<a class="btn" href="{{ .RelPermalink }}" >About {{ lower .Title }}</a></section>{{ end }}
+</div>{{ partial "c-visit.html" . }}{{ end }}
+{{ define "scripts" }}{{ partial "js.html" "drawing" }}{{ end }}

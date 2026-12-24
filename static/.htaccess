@@ -1,0 +1,160 @@
+ErrorDocument 404 /404.html
+Options -Indexes
+DirectoryIndex index.html
+RewriteEngine On
+
+# SmileBay Signature: old addresses. Works once smilebayimplantcentre.com points to this hosting.
+RewriteCond %{HTTP_HOST} !(^|\.)smilebayimplantcentre\.com$ [NC]
+RewriteRule ^ - [S=76]
+RewriteRule "^about-1/?$" https://smilebaydental.com/signature/community/ [R=301,L]
+RewriteRule "^team/?$" https://smilebaydental.com/signature/ [R=301,L]
+RewriteRule "^team-4/?$" https://smilebaydental.com/signature/dentists/ [R=301,L]
+RewriteRule "^our-doctors/?$" https://smilebaydental.com/signature/dentists/ [R=301,L]
+RewriteRule "^services/?$" https://smilebaydental.com/signature/treatments/ [R=301,L]
+RewriteRule "^services-9/?$" https://smilebaydental.com/signature/technology/ [R=301,L]
+RewriteRule "^implantdentistry/?$" https://smilebaydental.com/signature/treatments/implants/ [R=301,L]
+RewriteRule "^digitalsmiledesign/?$" https://smilebaydental.com/signature/treatments/smile-makeover/ [R=301,L]
+RewriteRule "^periodontaltreatment/?$" https://smilebaydental.com/signature/treatments/gum-treatment/ [R=301,L]
+RewriteRule "^generaldentistry/?$" https://smilebaydental.com/signature/treatments/general-dentistry/ [R=301,L]
+RewriteRule "^digitaldentallab/?$" https://smilebaydental.com/signature/dental-lab/ [R=301,L]
+RewriteRule "^copy-of-digital-dental-lab/?$" https://smilebaydental.com/signature/dental-lab/ [R=301,L]
+RewriteRule "^copy-of-dental-academy/?$" https://smilebaydental.com/signature/academy/ [R=301,L]
+RewriteRule "^booknow/?$" https://smilebaydental.com/signature/contact/ [R=301,L]
+RewriteRule "^book-online/?$" https://smilebaydental.com/signature/contact/ [R=301,L]
+RewriteRule "^coming-soon-03/?$" https://smilebaydental.com/signature/ [R=301,L]
+RewriteRule "^post/a-multidisciplinary-approach-hooi-xian-s-smile-makeover-story/?$" https://smilebaydental.com/a-multidisciplinary-approach-hooi-xians-smile-makeover-story/ [R=301,L]
+RewriteRule "^post/a-night-to-remember-25th-anniversary-gala-dinner/?$" https://smilebaydental.com/signature/news/a-night-to-remember-25th-anniversary-gala-dinner/ [R=301,L]
+RewriteRule "^post/advanced-endodontic-workshop-with-dr-jeyavel-rajan/?$" https://smilebaydental.com/signature/news/advanced-endodontic-workshop-with-dr-jeyavel-rajan/ [R=301,L]
+RewriteRule "^post/all-about-the-hollywood-smile/?$" https://smilebaydental.com/all-about-the-hollywood-smile/ [R=301,L]
+RewriteRule "^post/bowling-night/?$" https://smilebaydental.com/signature/news/bowling-night/ [R=301,L]
+RewriteRule "^post/bridal-smile-makeover-overcoming-dental-anxiety-for-a-radiant-wedding-day-smile-with-dr-liew-xy/?$" https://smilebaydental.com/signature/news/bridal-smile-makeover-overcoming-dental-anxiety-for-a-radiant-wedding-day-smile-with-dr-liew-xy/ [R=301,L]
+RewriteRule "^post/can-porcelain-veneers-be-removed-without-drilling/?$" https://smilebaydental.com/can-porcelain-veneers-be-removed-without-drilling/ [R=301,L]
+RewriteRule "^post/celebrating-another-milestone-happy-birthday-dr-yong/?$" https://smilebaydental.com/signature/news/celebrating-another-milestone-happy-birthday-dr-yong/ [R=301,L]
+RewriteRule "^post/chinese-new-year-open-house-celebration/?$" https://smilebaydental.com/signature/news/chinese-new-year-open-house-celebration/ [R=301,L]
+RewriteRule "^post/dental-tourism-at-smilebay/?$" https://smilebaydental.com/signature/news/dental-tourism-at-smilebay/ [R=301,L]
+RewriteRule "^post/from-self-conscious-to-confident-josephine-s-invisalign-journey-with-dr-liew/?$" https://smilebaydental.com/from-self-conscious-to-confident-josephines-invisalign-journey-with-dr-liew/ [R=301,L]
+RewriteRule "^post/give-back-a-smile-csr-closing-ceremony/?$" https://smilebaydental.com/give-back-a-smile-csr-closing-ceremony/ [R=301,L]
+RewriteRule "^post/grand-opening-ceremony-of-smilebay-signature/?$" https://smilebaydental.com/signature/news/grand-opening-ceremony-of-smilebay-signature/ [R=301,L]
+RewriteRule "^post/happy-birthday-dr-cynthia/?$" https://smilebaydental.com/signature/news/happy-birthday-dr-cynthia/ [R=301,L]
+RewriteRule "^post/happy-birthday-dr-ellie/?$" https://smilebaydental.com/signature/news/happy-birthday-dr-ellie/ [R=301,L]
+RewriteRule "^post/happy-birthday-dr-ian/?$" https://smilebaydental.com/signature/news/happy-birthday-dr-ian/ [R=301,L]
+RewriteRule "^post/happy-birthday-dr-liew/?$" https://smilebaydental.com/signature/news/happy-birthday-dr-liew/ [R=301,L]
+RewriteRule "^post/happy-birthday-dr-yong/?$" https://smilebaydental.com/happy-birthday-dr-yong/ [R=301,L]
+RewriteRule "^post/happy-birthday-roza/?$" https://smilebaydental.com/signature/news/happy-birthday-roza/ [R=301,L]
+RewriteRule "^post/happy-birthday-to-our-digital-dental-lab-designer-aliza/?$" https://smilebaydental.com/signature/news/happy-birthday-to-our-digital-dental-lab-designer-aliza/ [R=301,L]
+RewriteRule "^post/happy-birthday-to-our-dsa-nurul-huda/?$" https://smilebaydental.com/signature/news/happy-birthday-to-our-dsa-nurul-huda/ [R=301,L]
+RewriteRule "^post/happy-birthday-to-our-dsa-ummi/?$" https://smilebaydental.com/signature/news/happy-birthday-to-our-dsa-ummi/ [R=301,L]
+RewriteRule "^post/happy-birthday-to-our-front-desk-roza/?$" https://smilebaydental.com/signature/news/happy-birthday-to-our-front-desk-roza/ [R=301,L]
+RewriteRule "^post/happy-chinese-new-year/?$" https://smilebaydental.com/signature/news/happy-chinese-new-year/ [R=301,L]
+RewriteRule "^post/implant-supported-denture/?$" https://smilebaydental.com/signature/news/implant-supported-denture/ [R=301,L]
+RewriteRule "^post/implant-treatment-for-amanda-from-sydney-australia/?$" https://smilebaydental.com/signature/news/implant-treatment-for-amanda-from-sydney-australia/ [R=301,L]
+RewriteRule "^post/invisalign-smile-transformation-with-dr-ellie-closing-the-gaps-to-a-perfect-smile/?$" https://smilebaydental.com/signature/news/invisalign-smile-transformation-with-dr-ellie-closing-the-gaps-to-a-perfect-smile/ [R=301,L]
+RewriteRule "^post/it-s-flydayyyyy/?$" https://smilebaydental.com/signature/news/it-s-flydayyyyy/ [R=301,L]
+RewriteRule "^post/malaysia-international-implant-and-digital-dentistry-symposium-2024-miis-2024/?$" https://smilebaydental.com/signature/news/malaysia-international-implant-and-digital-dentistry-symposium-2024-miis-2024/ [R=301,L]
+RewriteRule "^post/mastering-digital-dentistry-with-3shape-super-class/?$" https://smilebaydental.com/signature/news/mastering-digital-dentistry-with-3shape-super-class/ [R=301,L]
+RewriteRule "^post/merry-christmas-from-smilebay-signature/?$" https://smilebaydental.com/signature/news/merry-christmas-from-smilebay-signature/ [R=301,L]
+RewriteRule "^post/mr-paul-s-implant-journey/?$" https://smilebaydental.com/signature/news/mr-paul-s-implant-journey/ [R=301,L]
+RewriteRule "^post/navigating-the-midpoint/?$" https://smilebaydental.com/signature/news/navigating-the-midpoint/ [R=301,L]
+RewriteRule "^post/on-saturday-we-wear-pink/?$" https://smilebaydental.com/signature/news/on-saturday-we-wear-pink/ [R=301,L]
+RewriteRule "^post/same-day-crown-service-available-only-in-smilebay-signature-implant-centre/?$" https://smilebaydental.com/signature/news/same-day-crown-service-available-only-in-smilebay-signature-implant-centre/ [R=301,L]
+RewriteRule "^post/same-day-crown-transformation/?$" https://smilebaydental.com/signature/news/same-day-crown-transformation/ [R=301,L]
+RewriteRule "^post/selamat-hari-raya-aidilfitri/?$" https://smilebaydental.com/signature/news/selamat-hari-raya-aidilfitri/ [R=301,L]
+RewriteRule "^post/service-with-a-smile/?$" https://smilebaydental.com/signature/news/service-with-a-smile/ [R=301,L]
+RewriteRule "^post/smile-makeover-journey/?$" https://smilebaydental.com/signature/news/smile-makeover-journey/ [R=301,L]
+RewriteRule "^post/smile-makeover-transformation/?$" https://smilebaydental.com/signature/news/smile-makeover-transformation/ [R=301,L]
+RewriteRule "^post/smilebay-at-malaysia-50-expo-at-setia-spice-arena/?$" https://smilebaydental.com/smilebay-at-malaysia-50-expo-at-setia-spice-arena/ [R=301,L]
+RewriteRule "^post/smilebay-attends-the-world-clinical-laser-institute-2023-asia-pacific-symposium/?$" https://smilebaydental.com/signature/news/smilebay-attends-the-world-clinical-laser-institute-2023-asia-pacific-symposium/ [R=301,L]
+RewriteRule "^post/smilebay-awarded-the-cht-award-2024/?$" https://smilebaydental.com/signature/news/smilebay-awarded-the-cht-award-2024/ [R=301,L]
+RewriteRule "^post/smilebay-company-annual-dinner/?$" https://smilebaydental.com/signature/news/smilebay-company-annual-dinner/ [R=301,L]
+RewriteRule "^post/smilebay-internal-training/?$" https://smilebaydental.com/signature/news/smilebay-internal-training/ [R=301,L]
+RewriteRule "^post/smilebay-signature-introduces-a-gentler-dental-experience-with-waterlase-laser/?$" https://smilebaydental.com/signature/news/smilebay-signature-introduces-a-gentler-dental-experience-with-waterlase-laser/ [R=301,L]
+RewriteRule "^post/smilebay-signature-s-grand-opening-featured-in-the-star/?$" https://smilebaydental.com/signature/news/smilebay-signature-s-grand-opening-featured-in-the-star/ [R=301,L]
+RewriteRule "^post/start-the-week-with-a-smile/?$" https://smilebaydental.com/signature/news/start-the-week-with-a-smile/ [R=301,L]
+RewriteRule "^post/team-appreciation-dinner/?$" https://smilebaydental.com/signature/news/team-appreciation-dinner/ [R=301,L]
+RewriteRule "^post/team-bonding-phone-case-swap/?$" https://smilebaydental.com/signature/news/team-bonding-phone-case-swap/ [R=301,L]
+RewriteRule "^post/team-gathering/?$" https://smilebaydental.com/signature/news/team-gathering/ [R=301,L]
+RewriteRule "^post/the-ultimate-dental-tourism-destination-lies-in-smilebay-signature/?$" https://smilebaydental.com/the-ultimate-dental-tourism-destination-lies-in-smilebay-signature/ [R=301,L]
+RewriteRule "^post/transforming-comfort-and-confidence-the-journey-to-a-suction-effective-mandibular-complete-denture/?$" https://smilebaydental.com/transforming-comfort-and-confidence-the-journey-to-a-suction-effective-mandibular-complete-denture-semcd/ [R=301,L]
+RewriteRule "^post/unleashing-creativity-dental-team-brainstorms-for-our-upcoming-dental-website/?$" https://smilebaydental.com/signature/news/unleashing-creativity-dental-team-brainstorms-for-our-upcoming-dental-website/ [R=301,L]
+RewriteRule "^post/work-hard-play-hard/?$" https://smilebaydental.com/signature/news/work-hard-play-hard/ [R=301,L]
+RewriteRule "^post/半口-全口种植-all-on-4-6/?$" https://smilebaydental.com/signature/news/all-on-4-6-chinese/ [R=301,L]
+RewriteRule "^post/广东省民营牙科协会代表团到访参观/?$" https://smilebaydental.com/signature/news/guangdong-dental-association-visit/ [R=301,L]
+RewriteRule ^(blog|post)(/|$) https://smilebaydental.com/signature/news/ [R=301,L]
+RewriteRule ^service-page/ https://smilebaydental.com/signature/contact/ [R=301,L]
+RewriteRule ^ https://smilebaydental.com/signature/ [R=301,L]
+
+# SmileBay Specialist: old addresses. Works once smilebayspecialist.com points to this hosting.
+RewriteCond %{HTTP_HOST} !(^|\.)smilebayspecialist\.com$ [NC]
+RewriteRule ^ - [S=28]
+RewriteRule "^about-us/?$" https://smilebaydental.com/specialist/about/ [R=301,L]
+RewriteRule "^meet-our-team/?$" https://smilebaydental.com/specialist/specialists/ [R=301,L]
+RewriteRule "^services/?$" https://smilebaydental.com/specialist/treatments/ [R=301,L]
+RewriteRule "^endodontics/?$" https://smilebaydental.com/specialist/treatments/endodontics/ [R=301,L]
+RewriteRule "^periodontics/?$" https://smilebaydental.com/specialist/treatments/periodontics/ [R=301,L]
+RewriteRule "^prosthodontics/?$" https://smilebaydental.com/specialist/treatments/prosthodontics/ [R=301,L]
+RewriteRule "^implant-dentistry/?$" https://smilebaydental.com/specialist/treatments/implant-dentistry/ [R=301,L]
+RewriteRule "^revision-dentistry-2/?$" https://smilebaydental.com/specialist/treatments/revision-dentistry/ [R=301,L]
+RewriteRule "^request-an-appointment/?$" https://smilebaydental.com/specialist/contact/ [R=301,L]
+RewriteRule "^blog/?$" https://smilebaydental.com/specialist/articles/ [R=301,L]
+RewriteRule "^category/blog/?$" https://smilebaydental.com/specialist/articles/ [R=301,L]
+RewriteRule "^location/?$" https://smilebaydental.com/specialist/contact/ [R=301,L]
+RewriteRule "^2026/11/03/failed-root-canal-can-a-failed-root-canal-be-saved/?$" https://smilebaydental.com/specialist/articles/can-a-failed-root-canal-be-saved/ [R=301,L]
+RewriteRule "^2026/10/07/veneer-crown-or-onlay-more-is-not-always-better/?$" https://smilebaydental.com/specialist/articles/veneer-crown-or-onlay-more-is-not-always-better/ [R=301,L]
+RewriteRule "^2026/09/08/tooth-still-hurts-after-root-canal-heres-why/?$" https://smilebaydental.com/specialist/articles/tooth-still-hurts-after-root-canal/ [R=301,L]
+RewriteRule "^2026/07/22/implant-doesnt-feel-right/?$" https://smilebaydental.com/specialist/articles/implant-doesnt-feel-right/ [R=301,L]
+RewriteRule "^2026/07/19/root-canal-or-dental-implant-a-specialist-guide-smilebay-specialist-centre/?$" https://smilebaydental.com/specialist/articles/root-canal-or-dental-implant/ [R=301,L]
+RewriteRule "^2026/07/15/smile-makeover-its-more-than-just-a-beautiful-smile/?$" https://smilebaydental.com/specialist/articles/smile-makeover-do-you-need-veneers/ [R=301,L]
+RewriteRule "^2026/04/14/all-on-6-management-2/?$" https://smilebaydental.com/specialist/articles/why-do-dental-treatments-fail/ [R=301,L]
+RewriteRule "^2026/04/14/when-should-you-see-a-dental-specialist-instead-of-a-general-dentist/?$" https://smilebaydental.com/specialist/articles/when-should-you-see-a-dental-specialist-instead-of-a-general-dentist/ [R=301,L]
+RewriteRule "^2025/11/26/all-on-6-management/?$" https://smilebaydental.com/specialist/cases/all-on-6-management/ [R=301,L]
+RewriteRule "^2025/11/26/management-of-failed-implants/?$" https://smilebaydental.com/specialist/cases/management-of-failed-implants/ [R=301,L]
+RewriteRule "^2025/11/26/drug-influenced-gingiva-overgrowth-management/?$" https://smilebaydental.com/specialist/cases/drug-influenced-gingiva-overgrowth-management/ [R=301,L]
+RewriteRule "^2025/11/26/complex-endodontic-management/?$" https://smilebaydental.com/specialist/cases/complex-endodontic-management/ [R=301,L]
+RewriteRule "^2025/11/26/test-blog/?$" https://smilebaydental.com/specialist/cases/tooth-wear-management/ [R=301,L]
+RewriteRule "^2025/10/29/lorem-ipsum-dolor-sit-amet-consectetur-tristique-sed-et-2/?$" https://smilebaydental.com/specialist/cases/endodontic-microsurgery/ [R=301,L]
+RewriteRule ^member/ https://smilebaydental.com/specialist/specialists/ [R=301,L]
+RewriteRule ^ https://smilebaydental.com/specialist/ [R=301,L]
+
+# One main address: https, no www
+RewriteCond %{HTTP_HOST} ^www\.smilebaydental\.com$ [NC]
+RewriteRule ^(.*)$ https://smilebaydental.com/$1 [R=301,L]
+RewriteCond %{HTTP_HOST} ^smilebaydental\.com$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+RewriteRule ^(.*)$ https://smilebaydental.com/$1 [R=301,L]
+
+# SmileBay Dental: old addresses
+RewriteRule ^index\.php/\d{4}/\d{2}/\d{2}/(.+)$ /$1 [R=301,L]
+RewriteRule ^index\.php/(.+)$ /$1 [R=301,L]
+RewriteRule ^index\.php$ / [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)(p|page_id|cat|author)=\d+
+RewriteRule ^$ /blog/? [R=301,L]
+RewriteRule ^(comments/)?feed/?$ /blog/index.xml [R=301,L]
+RewriteRule ^(.+)/feed/?$ /$1/ [R=301,L]
+RewriteRule ^author/ /blog/ [R=301,L]
+RewriteRule ^tag/ /blog/ [R=301,L]
+RewriteRule ^category/uncategorized(/.*)?$ /blog/ [R=301,L]
+RewriteRule ^thank-you(-for-your-application)?/?$ / [R=301,L]
+RewriteRule ^login-customizer/?$ / [R=301,L]
+RewriteRule ^sitemap\.rss$ /sitemap.xml [R=301,L]
+RewriteRule ^(wp-sitemap|sitemap_index|post-sitemap|page-sitemap)\.xml$ /sitemap.xml [R=301,L]
+
+# Send text files squeezed small
+<IfModule mod_brotli.c>
+AddOutputFilterByType BROTLI_COMPRESS text/html text/css text/plain text/xml application/xml application/rss+xml application/javascript text/javascript image/svg+xml
+</IfModule>
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/rss+xml application/javascript text/javascript image/svg+xml
+</IfModule>
+
+# Let browsers keep files. Styles, scripts and resized pictures get a new name when they change, so those can stay a year.
+AddType font/woff2 .woff2
+<IfModule mod_headers.c>
+<FilesMatch "\.(webp|jpg|jpeg|png|ico|mp4)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "(\.(css|js|woff2)|_hu_[0-9a-f]+\.(webp|jpg|jpeg|png))$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+</IfModule>
+AddDefaultCharset utf-8

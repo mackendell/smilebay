@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+{{- $site := "SmileBay Dental" }}{{ if eq .Params.brand "signature" }}{{ $site = "SmileBay Signature" }}{{ else if eq .Params.brand "specialist" }}{{ $site = "SmileBay Specialist" }}{{ end }}
+{{- $t := .Params.seo | default (printf "%s | %s" .Title $site) }}{{ $d := .Description | default .Summary | plainify | truncate 170 }}
+{{- if eq .Kind "term" }}{{ $n := index site.Params.categories .Data.Term | default .Title }}{{ $t = printf "%s articles | SmileBay Dental" $n }}{{ $d = printf "Articles about %s from the SmileBay Dental team in Penang." (lower $n) }}{{ end }}
+{{- $url := .Permalink }}{{ if or .IsSection (eq .Kind "term") }}{{ with .Paginator }}{{ if gt .PageNumber 1 }}{{ $url = .URL | absURL }}{{ $t = printf "%s, page %d" $t .PageNumber }}{{ end }}{{ end }}{{ end }}
+<title>{{ $t }}</title>
+<meta name="description" content="{{ $d }}">
+<link rel="canonical" href="{{ $url }}">
+<meta property="og:title" content="{{ $t }}"><meta property="og:description" content="{{ $d }}"><meta property="og:url" content="{{ $url }}"><meta property="og:type" content="{{ if and .IsPage (gt .Date.Year 1900) }}article{{ else }}website{{ end }}">
+{{- $card := printf "share-%s.jpg" (.Params.brand | default "main") | absURL }}{{ $cw := 1200 }}{{ $ch := 630 }}{{ $ct := "image/jpeg" }}
+{{- if and .IsPage (gt .Date.Year 1900) }}{{ with .Params.image }}{{ with resources.Get . }}{{ with .Fit "1200x1200 jpg" }}{{ $card = .Permalink }}{{ $cw = .Width }}{{ $ch = .Height }}{{ end }}{{ end }}{{ end }}{{ end }}
+<meta property="og:site_name" content="{{ $site }}"><meta property="og:locale" content="en_MY">
+<meta property="og:image" content="{{ $card }}"><meta property="og:image:type" content="{{ $ct }}"><meta property="og:image:width" content="{{ $cw }}"><meta property="og:image:height" content="{{ $ch }}"><meta property="og:image:alt" content="{{ $t }}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ $t }}"><meta name="twitter:description" content="{{ $d }}"><meta name="twitter:image" content="{{ $card }}">
+{{- $fi := .Params.brand | default "main" }}
+<link rel="icon" type="image/png" sizes="96x96" href="/favicon-{{ $fi }}.png"><link rel="apple-touch-icon" href="/touch-{{ $fi }}.png">
+{{- with (site.GetPage "/blog").OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="SmileBay Dental blog">{{ end }}
+{{- range resources.Match "fonts/*.woff2" }}{{ .Publish }}{{ end }}
+{{- range cond (eq $fi "specialist") (slice "hanken-grotesk") (cond (eq $fi "signature") (slice "marcellus" "figtree") (slice "libre-baskerville" "figtree")) }}
+<link rel="preload" href="/fonts/{{ . }}.woff2" as="font" type="font/woff2" crossorigin>{{ end }}
+{{- $css := slice (resources.Get "css/fonts.css") (resources.Get "css/main.css") }}{{ with .Params.brand }}{{ $css = $css | append (resources.Get (printf "css/%s.css" .)) }}{{ end }}
+{{ with $css | resources.Concat (printf "css/smilebay-%s.css" $fi) | minify | fingerprint "md5" }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{ partial "schema.html" . }}
+</head>
+<body{{ with .Params.brand }} class="b-{{ . }}{{ if or $.Params.pale (and $.IsPage (eq $.CurrentSection.RelPermalink "/specialist/articles/")) }} pale{{ end }}"{{ end }}>
+<a class="skip" href="#main">Skip to content</a>
+{{ partial "header.html" . }}
+<main id="main">{{ block "main" . }}{{ end }}</main>
+{{ partial "footer.html" . }}
+{{ partial "js.html" "site" }}{{ block "scripts" . }}{{ end }}
+</body></html>

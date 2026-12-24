@@ -1,0 +1,49 @@
+name: Preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      HUGO: 0.166.0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: resources
+          key: images-${{ hashFiles('assets/img/**', 'assets/uploads/**') }}
+          restore-keys: images-
+      - name: Build
+        run: |
+          curl -sSfL "https://github.com/gohugoio/hugo/releases/download/v${HUGO}/hugo_extended_${HUGO}_linux-amd64.tar.gz" | tar -xz -C /usr/local/bin hugo
+          hugo
+      # The preview lives in a sub-folder, so links that start with / need its name in front
+      - name: Fit links to the preview address and hide it from search engines
+        run: |
+          B="/${GITHUB_REPOSITORY#*/}"; export B
+          find public -name '*.html' -print0 | xargs -0 perl -pi -e 's{((?:href|src|poster|action)=")/(?!/)}{$1$ENV{B}/}g; s{(srcset="[^"]*")}{my $s=$1; $s=~s#(srcset="|, ?)/#$1$ENV{B}/#g; $s}ge; s{url\(/(?!/)}{url($ENV{B}/}g; s{<head>}{<head><meta name="robots" content="noindex,nofollow">}'
+          # Share cards need full addresses, and the real website does not have these pictures yet
+          export P="https://${GITHUB_REPOSITORY_OWNER}.github.io$B/"
+          find public -name '*.html' -print0 | xargs -0 perl -pi -e 's{(<meta (?:property|name)="?(?:og:image|og:url|twitter:image)"? content="?)https://smilebaydental\.com/}{$1$ENV{P}}g'
+          printf 'User-agent: *\nDisallow: /\n' > public/robots.txt
+          rm -f public/.htaccess public/llms.txt public/send.php
+          find public \( -name 'sitemap.xml' -o -name 'index.xml' \) -delete
+          # Stop if any page could be listed by a search engine
+          test -z "$(grep -rL --include='*.html' 'content="noindex,nofollow"' public)"
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: deploy
+        uses: actions/deploy-pages@v4

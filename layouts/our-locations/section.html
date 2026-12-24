@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "hero.html" (dict "h" "Dental clinics across Penang" "p" "Seven branches, plus our implant centre at Weld Quay. Message your branch directly. All branches close on Sundays and public holidays.") }}
+<div class="jump wrap">{{ range hugo.Data.clinics }}<a href="#{{ .slug }}">{{ .name }}</a>{{ end }}</div>
+{{ range $side := slice "Penang Island" "Mainland" }}<section class="wrap places"><h2>{{ $side }}</h2>
+{{ range where hugo.Data.clinics "side" $side }}{{ $n := .name }}
+<article id="{{ .slug }}"><div><h3><a href="/our-locations/{{ .slug }}/">{{ .name }}</a></h3><p>{{ .address }}</p><p>{{ .hours }}</p><p><a href="tel:{{ replaceRE `[ -]` "" .phone }}">{{ .phone }}</a>{{ with .landline }}<br><a href="tel:{{ replaceRE `[ -]` "" . }}">{{ . }}</a>{{ end }}</p>
+<div class="act"><a class="btn small" href="https://wa.me/{{ .wa }}" aria-label="WhatsApp {{ .name }}">WhatsApp</a><a class="link" href="{{ .map }}" aria-label="Directions to {{ .name }}">Directions</a></div></div>
+<div><h4>Dentists here</h4><ul class="mini">{{ range hugo.Data.doctors }}{{ if in (split .at ", ") $n }}<li><a href="/our-doctors/{{ .slug }}/">{{ .name }}</a><span>{{ .focus }}</span></li>{{ end }}{{ end }}</ul></div>
+<div class="tour">{{ with .tour }}<video controls preload="none" playsinline src="/media/{{ . }}" poster="/media/{{ replace . ".mp4" ".jpg" }}" aria-label="Video tour of {{ $n }}"></video>{{ end }}</div></article>
+{{ end }}</section>{{ end }}
+<section class="wrap places"><h2>Our two centres</h2><div class="two"><a class="link" href="/signature/">SmileBay Signature, George Town</a><a class="link" href="/specialist/">SmileBay Specialist, Bangsar, KL</a></div></section>
+{{ end }}

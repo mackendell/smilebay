@@ -1,0 +1,8 @@
+{{ range .Params.blocks }}<section class="bk bk-{{ .type }}{{ if .img }} has-img{{ end }}">
+{{ if .img }}<div class="bk-pic">{{ partial "img.html" (dict "src" .img "w" 1600 "sizes" "(max-width:900px) 100vw, 60vw" "alt" .alt) }}</div>{{ end }}
+<div class="bk-tx"><h2>{{ .h }}</h2>
+{{ if eq .type "text" }}{{ range .p }}<p>{{ . }}</p>{{ end }}
+{{ else if eq .type "steps" }}<ol>{{ range .items }}<li><h3>{{ .n }}</h3><p>{{ .t }}</p></li>{{ end }}</ol>
+{{ else if eq .type "faq" }}<div class="faq">{{ range .items }}<details><summary>{{ .n }}</summary><p>{{ .t }}</p></details>{{ end }}</div>
+{{ else }}<dl>{{ range .items }}<div><dt>{{ .n }}</dt><dd>{{ .t }}</dd></div>{{ end }}</dl>{{ end }}</div></section>
+{{ end }}

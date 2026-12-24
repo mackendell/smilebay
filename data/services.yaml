@@ -1,0 +1,60 @@
+general:
+  title: General
+  lead: Check-ups, cleaning, fillings and root canals. The everyday work that keeps your own teeth healthy for longer.
+  photo: img/chair.jpg
+  alt: A SmileBay dentist in a black uniform working on a patient
+  tall: true
+  cat: general
+  items:
+    - {name: Scaling and polishing, text: "Removes plaque and tartar to keep your gums healthy. We suggest once every six months."}
+    - {name: Deep cleaning, text: "Clears plaque, tartar and bacteria from below the gum line, down to the tooth roots."}
+    - {name: Tooth filling, text: "Restores decayed teeth, and repairs cracked or broken ones, back to normal shape and function."}
+    - {name: Root canal treatment, text: "The infected nerve and pulp are removed, then the inside of the tooth is cleaned and sealed. You keep the tooth."}
+    - {name: Extraction, text: "For teeth that cannot be saved, removed gently and safely."}
+    - {name: Dentures and SEMCD, text: "Dentures replace lost teeth. If your lower denture is loose or moves, SEMCD is a lower denture designed to hold by suction."}
+    - {name: Night guard, text: "Also called an occlusal splint. Custom-made to protect your teeth from grinding while you sleep."}
+    - {name: Topical fluoride, text: "Usually applied after a cleaning. It strengthens enamel and reduces sensitivity."}
+    - {name: Fissure sealant, text: "Seals the deep grooves in back teeth, where brushing cannot reach and decay often starts."}
+cosmetic:
+  title: Cosmetic
+  lead: Every face is different. We plan your smile to suit your features, and to work well when you bite and chew.
+  photo: img/smile.jpg
+  alt: A smiling woman
+  cat: smile-makeover
+  items:
+    - {name: Smile makeover, text: "A personal plan that combines cosmetic and restorative treatments to improve both how your teeth look and how they work."}
+    - {name: Veneers, text: "Thin, tooth-coloured shells for chipped, broken, discoloured or small teeth."}
+    - {name: Crowns and bridges, text: "A crown covers a tooth to restore its shape, size and strength. A bridge replaces one or more missing teeth."}
+    - {name: Braces, text: "Straightens teeth and corrects bite problems."}
+    - {name: Invisalign, text: "Clear, removable aligners that straighten teeth without wires. SmileBay is a Platinum Elite Invisalign Provider for 2025."}
+    - {name: Teeth whitening, text: "Brightens your teeth in under 30 minutes."}
+    - {name: Myobrace, text: "Early treatment for growing children. It works on the causes of crooked teeth, often without the need for braces."}
+  more:
+    title: What a smile makeover can fix
+    items:
+      - {name: Chipped or broken teeth, text: "Repaired with dental bonding or porcelain veneers."}
+      - {name: Stained teeth, text: "Whitening first. If that is not enough, crowns or veneers are an option."}
+      - {name: Uneven gums, text: "Gum contouring or crown lengthening reshapes the gum line."}
+      - {name: Gaps, text: "Closed with veneers or orthodontic treatment."}
+      - {name: Missing teeth, text: "Replaced with dental implants or bridges."}
+surgical:
+  title: Surgical
+  lead: Dental implants, and the bone work that makes them possible. For missing teeth, or teeth that cannot be saved.
+  photo: img/implant.jpg
+  alt: A model showing a dental implant between two natural teeth
+  tall: true
+  cat: advance-dental-implant
+  items:
+    - {name: Single and multiple implants, text: "Replaces missing teeth so you can bite, chew and speak comfortably again."}
+    - {name: Bone graft, text: "Adds volume and density where the jaw has lost bone, so an implant can be anchored firmly."}
+    - {name: Sinus lift, text: "Adds bone to the upper back jaw, giving the implant a secure place while keeping the sinus safe."}
+    - {name: Implant-supported denture, text: "Snaps onto dental implants, so there is no messy adhesive and no slipping."}
+    - {name: Wisdom teeth, text: "Removal of impacted wisdom teeth, by dentists with a special interest in minor oral surgery."}
+  more:
+    title: What is a dental implant?
+    items:
+      - {name: An artificial tooth root, text: "It is placed in the jawbone by surgery and holds a replacement tooth or bridge."}
+      - {name: It joins with the bone, text: "The jawbone fuses with the implant. This is called osseointegration, and it is what keeps the implant steady."}
+      - {name: It is made to match, text: "The crown is custom-made to the shape, size and colour of the teeth beside it."}
+      - {name: It helps protect the jaw, text: "Bone shrinks after a tooth is lost. An implant gives the bone the stimulation it needs."}
+      - {name: You clean it like a tooth, text: "Brush, floss and come in for regular check-ups."}

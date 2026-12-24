@@ -1,0 +1,15 @@
+{{- /* One picture in several widths, so each screen downloads only the size it needs.
+  src, alt, w (widest, default 1600), sizes (how wide it shows), eager (first thing on the page), later (a script loads it), class */ -}}
+{{- $i := resources.Get .src -}}
+{{- $max := math.Min (.w | default 1600) $i.Width | int -}}
+{{- $set := slice -}}{{- $mid := "" -}}{{- $big := "" -}}
+{{- range slice 480 800 1200 1600 2000 $max -}}
+  {{- if or (eq . $max) (lt (mul . 1.15) $max) -}}
+    {{- $big = $i.Resize (printf "%dx webp" .) -}}
+    {{- if le . 1200 }}{{ $mid = $big }}{{ end -}}
+    {{- $set = $set | append (printf "%s %dw" $big.RelPermalink .) -}}
+  {{- end -}}
+{{- end -}}
+{{- $set = delimit (uniq $set) ", " -}}{{- $d := cond (eq .later true) "data-" "" -}}
+<img{{ with .class }} class="{{ . }}"{{ end }} {{ printf `%ssrc="%s"` $d ($mid | default $big).RelPermalink | safeHTMLAttr }} {{ printf `%ssrcset="%s"` $d $set | safeHTMLAttr }} sizes="{{ .sizes | default "100vw" }}" width="{{ $big.Width }}" height="{{ $big.Height }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else if not .later }} loading="lazy"{{ end }}>
+{{- /**/ -}}

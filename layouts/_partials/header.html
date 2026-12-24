@@ -1,0 +1,17 @@
+{{- $cur := .RelPermalink -}}{{- $b := .Params.brand -}}{{- $home := "/" -}}{{- $btn := dict "u" "/contact-us/" "n" "Book a visit" -}}
+{{- $nav := slice (dict "u" "/services/" "n" "Services" "sub" true) (dict "u" "/our-doctors/" "n" "Dentists") (dict "u" "/our-locations/" "n" "Clinics" "sub" true) (dict "u" "/signature/" "n" "Signature") (dict "u" "/specialist/" "n" "Specialist") (dict "u" "/our-story/" "n" "Our story") (dict "u" "/blog/" "n" "Blog") -}}
+{{- $more := slice (dict "u" "/our-technologies/" "n" "Technology") (dict "u" "/career/" "n" "Careers") -}}
+{{- if eq $b "signature" }}{{ $home = "/signature/" }}{{ $btn = dict "u" "/signature/contact/" "n" "Book a consultation" -}}
+{{- $nav = slice (dict "u" "/signature/treatments/" "n" "Treatments" "sub" true) (dict "u" "/signature/dentists/" "n" "Dentists") (dict "u" "/signature/technology/" "n" "Technology") (dict "u" "/signature/dental-lab/" "n" "Dental lab") (dict "u" "/signature/academy/" "n" "Academy") (dict "u" "/signature/news/" "n" "News") -}}
+{{- $more = slice (dict "u" "/signature/community/" "n" "Community") (dict "u" "/" "n" "SmileBay Dental") -}}
+{{- else if eq $b "specialist" }}{{ $home = "/specialist/" }}{{ $btn = dict "u" "/specialist/contact/" "n" "Request an appointment" -}}
+{{- $nav = slice (dict "u" "/specialist/treatments/" "n" "Treatments" "sub" true) (dict "u" "/specialist/specialists/" "n" "Specialists") (dict "u" "/specialist/cases/" "n" "Cases") (dict "u" "/specialist/articles/" "n" "Articles") (dict "u" "/specialist/about/" "n" "About") -}}
+{{- $more = slice (dict "u" "/" "n" "SmileBay Dental") }}{{ end -}}
+<header class="top" id="top"><div class="bar">
+  {{ if eq $b "signature" }}<a class="logo" href="{{ $home }}" aria-label="SmileBay Signature home">{{ $w := (resources.Get "img/sig/logo-white.png").Resize "480x webp" }}<img class="lw" src="{{ $w.RelPermalink }}" width="{{ $w.Width }}" height="{{ $w.Height }}" alt=""></a>
+  {{ else if eq $b "specialist" }}{{ $w := (resources.Get "img/logo-specialist.webp").Resize "560x webp" }}<a class="logo" href="{{ $home }}" aria-label="SmileBay Specialist home"><span style="--logo:url({{ $w.RelPermalink }})"></span></a>
+  {{ else }}<a class="logo" href="/" aria-label="SmileBay Dental home">{{ partial "img.html" (dict "src" "img/logo.png" "w" 400 "sizes" "170px" "alt" "SmileBay Advanced Modern Dentistry" "eager" true) }}</a>{{ end }}
+  <nav aria-label="Main">{{ partial "navitems.html" (dict "nav" $nav "cur" $cur "id" "d") }}{{ if $b }}<a class="home" href="/">SmileBay Dental</a>{{ end }}</nav>
+  <a class="btn" href="{{ $btn.u }}">{{ $btn.n }}</a>
+  <details class="menu"><summary>Menu</summary><nav aria-label="Phone menu">{{ partial "navitems.html" (dict "nav" $nav "cur" $cur "id" "m") }}{{ range $more }}<a href="{{ .u }}">{{ .n }}</a>{{ end }}<a class="btn" href="{{ $btn.u }}">{{ $btn.n }}</a></nav></details>
+</div></header>

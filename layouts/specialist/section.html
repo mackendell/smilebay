@@ -1,0 +1,25 @@
+{{ define "main" }}{{ $s := hugo.Data.specialist }}
+<section class="opening dark" data-opening>
+<div class="reel">{{ range $i, $x := $s.film }}<div class="shot{{ if eq $i 0 }} on{{ end }}">{{ partial "img.html" (dict "src" .photo "w" 2560 "sizes" "(max-width:900px) 130vw, 100vw" "alt" .alt "eager" (eq $i 0) "later" (gt $i 0)) }}</div>{{ end }}</div>
+<div class="in say"><h1>Specialist care for difficult teeth</h1><div><p>Root canals, gums, implants and earlier dental work that has failed. We are in Bangsar, Kuala Lumpur, and we check first whether your own tooth can be kept.</p><a class="btn" href="/specialist/contact/">Request an appointment</a></div></div>
+<div class="in cues">{{ range $i, $x := $s.film }}<button type="button" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}"><i></i><strong>{{ .name }}</strong><span>{{ .text }}</span></button>{{ end }}</div>
+</section>
+
+<section class="in look" data-look><h2>What is bothering you?</h2>
+<div class="view"><div class="list">{{ range $i, $x := $s.worries }}{{ $t := index (where $s.services "slug" .slug) 0 }}<div class="q"><h3><button type="button" aria-expanded="{{ if eq $i 0 }}true{{ else }}false{{ end }}" aria-controls="w{{ $i }}" data-scene="{{ .slug }}">{{ .q }}</button></h3><div class="a" id="w{{ $i }}"><div>{{ partial "spot.html" .slug }}<p>{{ .a }}</p><p class="see"><a href="/specialist/treatments/{{ .slug }}/">{{ $t.name }}</a> with {{ .name }}</p></div></div></div>{{ end }}</div>
+<div class="glassbox"><canvas data-tooth="endodontics" role="img" aria-label="A 3D drawing of the tooth, gum and bone, showing the problem you picked"></canvas></div></div>
+<p class="else">Something else? <a href="tel:+60125023310">Call +60 12-502 3310</a> and describe it. Your own dentist can also refer you.</p></section>
+
+<section class="plan dark">{{ partial "img.html" (dict "src" "img/explain.jpg" "w" 2034 "alt" "Dr Teh Lay Ann explaining an X-ray on the wall screen to a patient in the chair") }}
+<div class="in"><h2>You see the problem on the screen before you decide</h2><div class="two"><div><h3>First visit</h3><p>You tell us what is wrong. We take X-rays, and a 3D scan when the case needs one.</p></div><div><h3>Second visit</h3><p>We show you the cause and go through the options, the risks and the likely results. Treatment usually starts after this.</p></div></div></div></section>
+
+<section class="in crew"><div class="crew-h"><h2>Three specialists and the founder of SmileBay</h2><a class="link" href="/specialist/specialists/">Read about each of them</a></div>{{ partial "img.html" (dict "src" "img/specialists.jpg" "w" 1440 "alt" "From left: Dr Victor Goh, Dr Teh Lay Ann, Dr Goo Chui Ling and Dr Yong Peng San") }}
+<ul>{{ range $n := slice "goh" "teh" "goo" "yong-kl" }}{{ range where $s.team "img" $n }}<li><a href="/specialist/specialists/#{{ .img }}">{{ .name }}</a><span>{{ .role }}</span><p>{{ .plain }}</p></li>{{ end }}{{ end }}</ul></section>
+
+<section class="tale dark"><div class="in"><div class="tale-h"><h2>Two years with one failed implant case</h2><p class="lead">A 62-year-old man came in with pain, swelling and a bad smell from his lower left side. Other implants there had already been taken out, and a bone graft had not settled it.</p></div>
+<ol><li style="--m:0"><h3>First day</h3><p>Pus around the last implant. We clean it and give antibiotics.</p></li><li style="--m:2"><h3>2 months</h3><p>Better, but not gone. The implant comes out.</p></li><li style="--m:5"><h3>5 months</h3><p>After healing, two new implants go in and the bone is rebuilt around them.</p></li><li style="--m:8"><h3>8 months</h3><p>Our prosthodontist fits the bridge.</p></li><li class="far"><h3>2-year review</h3><p>The bone around the implants is stable.</p></li></ol>
+<p class="more"><a href="/specialist/cases/management-of-failed-implants/">Read this case</a> (with clinical photos), or see <a href="/specialist/cases/">all the cases</a>. Every mouth heals differently, so your result may not be the same.</p></div></section>
+
+<section class="in asks2"><h2>Before you book</h2><div class="faq">{{ range $s.faq }}<details><summary>{{ .q }}</summary><p>{{ .a }}</p></details>{{ end }}<p class="ref">Are you a dentist? Send us root canal, gum, implant or full-mouth cases you would like help with. <a href="mailto:enquiry@smilebayspecialist.com?subject=Patient%20referral">Email a referral</a></p></div></section>
+{{ partial "c-visit.html" . }}{{ end }}
+{{ define "scripts" }}{{ partial "js.html" "specialist" }}{{ partial "js.html" "drawing" }}{{ end }}

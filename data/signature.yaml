@@ -1,0 +1,18 @@
+dentists:
+  - {f: yong, s: dr-yong-peng-san, n: Dr Yong Peng San, r: Implants and full-mouth rehabilitation}
+  - {f: ian, s: dr-ian-foo, n: Dr Ian Foo, r: Smile makeovers and guided implants}
+  - {f: ellie, s: dr-ellie-tan, n: Dr Ellie Tan, r: Clear aligners and smile makeovers}
+  - {f: liew, s: dr-liew-xin-yoong, n: Dr Liew Xin Yoong, r: Invisalign and smile makeovers}
+rooms:
+  - {f: lobby, t: The lobby, d: "Ground floor reception, open to visitors from 9am."}
+  - {f: lounge, t: The lounge, d: "Where you wait before your appointment."}
+  - {f: garden, t: The indoor garden, d: "On the way to the treatment rooms."}
+  - {f: atrium, t: The treatment floor, d: "Private rooms around a central desk."}
+  - {f: room, t: A treatment room, d: "Your scans appear on the wall screen."}
+  - {f: surgery, t: The surgery, d: "Used for implants and bone grafts."}
+  - {f: lecture, t: The Academy, d: "First floor, where dentists come to train."}
+rounds:
+  - {u: implants, img: img/sig/bridge.jpg, n: Dental implants}
+  - {u: smile-makeover, img: img/smile.jpg, n: Smile makeover}
+  - {u: gum-treatment, img: img/treatment.jpg, n: Gum treatment}
+  - {u: general-dentistry, img: img/sig/studio.jpg, n: General dentistry}

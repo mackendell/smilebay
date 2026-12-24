@@ -1,0 +1,9 @@
+{{- /* Pictures inside articles: small and medium sizes for the page, a large one for the full-screen view */ -}}
+{{- $alt := .PlainText -}}
+{{- with resources.Get (.Destination | safeURL) -}}
+  {{- $w := math.Min .Width 900 | int -}}
+  {{- $i := .Resize (printf "%dx webp" $w) -}}
+  {{- if gt $i.Width 600 }}{{ $s := .Resize "560x webp" }}<img src="{{ $i.RelPermalink }}" srcset="{{ $s.RelPermalink }} 560w, {{ $i.RelPermalink }} {{ $w }}w" sizes="(max-width:728px) calc(100vw - 48px), 680px"
+  {{- else }}<img src="{{ $i.RelPermalink }}"{{ end -}}
+  {{- if gt .Width 900 }} data-full-src="{{ (.Resize (printf "%dx webp" (math.Min .Width 1800 | int))).RelPermalink }}"{{ end }} width="{{ $i.Width }}" height="{{ $i.Height }}" alt="{{ $alt }}" loading="lazy">
+{{- else }}<img src="{{ .Destination | safeURL }}" alt="{{ $alt }}" loading="lazy">{{ end -}}

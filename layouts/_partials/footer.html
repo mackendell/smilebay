@@ -1,0 +1,24 @@
+{{- $p := site.Params -}}{{- $b := .Params.brand -}}
+{{- if eq $b "signature" -}}
+<div class="pill"><a href="https://wa.me/601188880188">WhatsApp us</a><a href="tel:+601188880188">Call</a><button type="button" class="up" aria-label="Back to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button></div>
+<footer><div class="wrap"><div><p class="big">SmileBay Signature</p><p>4, Pengkalan Weld<br>10300 George Town, Penang</p><p class="line"><a href="tel:+601188880188">+60 11-8888 0188</a><br><a href="mailto:enquiry@smilebayimplantcentre.com">enquiry@smilebayimplantcentre.com</a></p></div>
+<nav aria-label="Treatments"><a href="/signature/treatments/implants/">Dental implants</a><a href="/signature/treatments/smile-makeover/">Smile makeover</a><a href="/signature/treatments/gum-treatment/">Gum treatment</a><a href="/signature/treatments/general-dentistry/">General dentistry</a></nav>
+<nav aria-label="The centre"><a href="/signature/dentists/">Dentists</a><a href="/signature/technology/">Technology</a><a href="/signature/dental-lab/">Dental lab</a><a href="/signature/academy/">Academy</a><a href="/signature/community/">Give Back a Smile</a><a href="/signature/news/">News</a></nav>
+<nav aria-label="SmileBay group"><a href="/">SmileBay Dental</a><a href="/our-locations/">Our clinics</a><a href="/specialist/">SmileBay Specialist, KL</a><a href="/privacy/">Privacy</a></nav></div><p class="wrap copy">© {{ now.Year }} SmileBay Signature</p></footer>
+{{- else if eq $b "specialist" -}}
+<div class="pill"><a href="tel:+60125023310">Call Bangsar</a><a href="mailto:enquiry@smilebayspecialist.com">Email</a><button type="button" class="up" aria-label="Back to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button></div>
+<footer><div class="wrap"><div><p class="big">SmileBay Specialist</p><p>Level 1, Wisma TTGU, 43 Jalan Maarof<br>Bangsar, 59000 Kuala Lumpur</p><p class="line"><a href="tel:+60125023310">+60 12-502 3310</a><br><a href="mailto:enquiry@smilebayspecialist.com">enquiry@smilebayspecialist.com</a></p></div>
+<nav aria-label="Treatments">{{ range (site.GetPage "/specialist/treatments").RegularPages }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</nav>
+<nav aria-label="The centre"><a href="/specialist/specialists/">Specialists</a><a href="/specialist/cases/">Patient cases</a><a href="/specialist/articles/">Articles</a><a href="/specialist/about/">About</a><a href="/specialist/contact/">Appointments</a></nav>
+<nav aria-label="SmileBay group"><a href="/">SmileBay Dental</a><a href="/our-locations/">Penang clinics</a><a href="/signature/">SmileBay Signature</a><a href="/privacy/">Privacy</a></nav></div><p class="wrap copy">© {{ now.Year }} SmileBay Specialist</p></footer>
+{{- else -}}
+<div class="pill"><a href="https://wa.me/{{ $p.wa }}">WhatsApp us</a><a href="tel:{{ replaceRE `[ -]` "" $p.phone }}">Call</a><button type="button" class="up" aria-label="Back to top"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></button></div>
+<footer>
+  <div class="wrap"><div><p class="big">Not sure which clinic to pick?</p><a class="btn light" href="https://wa.me/{{ $p.wa }}">Message our main line</a>
+  <p class="line">{{ $p.phone }}<br><a href="mailto:{{ $p.email }}">{{ $p.email }}</a></p></div>
+  <nav aria-label="Clinics">{{ range hugo.Data.clinics }}<a href="/our-locations/{{ .slug }}/">{{ .name }}</a>{{ end }}<a href="/signature/">Weld Quay (Signature)</a><a href="/specialist/">Bangsar, KL (Specialist)</a></nav>
+  <nav aria-label="More"><a href="/services/">Services</a><a href="/our-doctors/">Dentists</a><a href="/our-technologies/">Technology</a><a href="/our-story/">Our story</a><a href="/career/">Careers</a><a href="/blog/">Blog</a><a href="/contact-us/">Contact</a><a href="/privacy/">Privacy</a></nav>
+  <nav aria-label="Social media"><a href="https://www.facebook.com/smilebaydentalsurgerypenang">Facebook</a><a href="https://www.instagram.com/smilebay.dental/">Instagram</a><a href="https://www.youtube.com/channel/UCAccs9knLQvg8O1P79botCg">YouTube</a></nav></div>
+  <p class="wrap copy">© {{ now.Year }} SmileBay Dental</p>
+</footer>
+{{- end -}}

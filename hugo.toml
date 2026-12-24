@@ -1,0 +1,44 @@
+baseURL = "https://smilebaydental.com/"
+locale = "en-MY"
+title = "SmileBay Dental"
+disableKinds = ["taxonomy"]
+enableRobotsTXT = true
+[pagination]
+pagerSize = 12
+[taxonomies]
+category = "categories"
+[permalinks.page]
+blog = "/:slug/"
+[permalinks.term]
+categories = "/category/:slug/"
+[imaging.webp]
+quality = 75
+[imaging.jpeg]
+quality = 80
+[outputFormats.llms]
+mediaType = "text/plain"
+baseName = "llms"
+isPlainText = true
+[outputs]
+home = ["html", "llms"]
+section = ["html", "rss"]
+term = ["html"]
+[markup.goldmark.renderer]
+unsafe = true
+[minify]
+minifyOutput = true
+[minify.tdewolff.html]
+keepQuotes = true
+keepDocumentTags = true
+keepEndTags = true
+keepWhitespace = false
+[params]
+wa = "60126245688"
+phone = "+60 12-624 5688"
+email = "enquiry@smilebaydental.com"
+[params.categories]
+advance-dental-implant = "Dental implants"
+digital-dental-lab = "Digital dental lab"
+general = "General"
+smile-makeover = "Smile makeover"
+technology-techniques = "Technology"

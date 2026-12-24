@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="wrap contact"><div><h1>Book a visit</h1><p>Tell us what you need. The branch will call or WhatsApp you to confirm a time.</p>
+<form id="book" method="post" action="/send.php" data-help="https://wa.me/{{ site.Params.wa }}"><input type="hidden" name="site" value="main"><div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div><label>Branch<select name="branch" required><option value="">Choose a branch</option>{{ range hugo.Data.clinics }}<option value="{{ .name }}">{{ .name }}{{ if ne .name .area }} ({{ .area }}){{ end }}</option>{{ end }}<option>Signature (Weld Quay)</option><option>Not sure, help me choose</option></select></label>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Phone or WhatsApp number<input name="phone" type="tel" autocomplete="tel" required></label>
+<label>What do you need?<select name="need">{{ range slice "Regular check-up" "Cleaning" "Filling" "Extraction" "Root canal treatment" "Gum treatment" "Crown, bridge or veneers" "Smile makeover" "Implants" "Full mouth reconstruction" "Invisalign" "Braces" "Dentures" "Teeth whitening" "Something else" }}<option>{{ . }}</option>{{ end }}</select></label>
+<label>Preferred day and time<input name="when" placeholder="Example: Tuesday morning"></label>
+<label class="full">Anything else? (optional)<textarea name="msg" rows="4"></textarea></label>
+<div class="full"><button class="btn">Send request</button><p class="sent" role="alert" hidden></p><p class="note">Your answers go to the clinic by email. The website does not keep a copy.</p></div></form>
+</div>
+<aside>{{ partial "img.html" (dict "src" "img/explain.jpg" "w" 1200 "sizes" "(max-width:900px) 100vw, 40vw" "alt" "A dentist explaining an X-ray to a patient" "eager" true) }}<h2>Prefer to call?</h2><p><a href="tel:+60126245688">{{ site.Params.phone }}</a><br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p><p><a class="link" href="/our-locations/">All branch numbers and hours</a></p><p>For Bangsar, Kuala Lumpur, see <a href="/specialist/contact/">SmileBay Specialist</a>.</p></aside></section>
+{{ end }}
+{{ define "scripts" }}{{ partial "js.html" "form" }}{{ end }}

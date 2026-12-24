@@ -1,0 +1,26 @@
+- group: Seeing the problem clearly
+  items:
+    - {img: "2457", name: 3D CBCT X-ray, text: "Shows bone, nerves and impacted teeth in 3D. Used to plan implants, braces and oral surgery."}
+    - {img: "1128", name: Panoramic 2D X-ray, text: "One 10-second scan of both jaws at a low dose. Every branch has one."}
+    - {img: "1125", name: ZEISS dental microscope, text: "Magnifies fine details. We mainly use it in root canal treatment, to find canals the eye can miss."}
+    - {img: "1132", name: Intra-oral camera, text: "Puts your own tooth on the big screen, so you see what the dentist sees."}
+- group: Scanning without the messy mould
+  items:
+    - {img: "2456", name: 3Shape TRIOS 5, text: "A small, light scanner that builds a 3D model of your teeth."}
+    - {img: "1100", name: 3Shape TRIOS 3, text: "3D scans for smile design, implant planning and prosthesis design."}
+    - {img: "2444", name: Primescan, text: "Captures up to one million 3D points per second."}
+    - {img: "1116", name: CEREC Omnicam, text: "A slim scanning tip that takes colour 3D images in one continuous pass."}
+- group: Designing and making your teeth
+  items:
+    - {img: "1126", name: 3Shape design software, text: "You and your dentist can preview a new smile on screen before treatment."}
+    - {img: "1127", name: CEREC CAD/CAM, text: "Scans, designs and mills porcelain crowns in the clinic. Handy for emergencies and travelling patients."}
+    - {img: "1119", name: CEREC SpeedFire, text: "Hardens and glazes porcelain in under 15 minutes. A regular oven takes hours."}
+    - {img: "1120", name: Zirkonzahn milling, text: "Our own lab makes crowns, bridges, night guards and full-mouth zirconia teeth."}
+    - {img: "2393", name: 3D printing, text: "Prints dental models and the surgical guides used in implant surgery."}
+- group: Treating with more care
+  items:
+    - {img: "2453", name: Guided implant surgery, text: "3D X-rays and scans are combined to plan the implant position, then a guide is printed for the surgery."}
+    - {img: "2454", name: Waterlase laser, text: "Laser energy and water, for gum disease, root canals and infected implants."}
+    - {img: "1123", name: Piezosurgery Touch, text: "Cuts bone precisely while protecting soft tissue, which reduces discomfort after surgery."}
+    - {img: "1122", name: KaVo EXPERTsurg LUX, text: "A light, precise motor for implant surgery."}
+    - {img: "1117", name: Gemini diode laser, text: "For gum treatment and other small soft-tissue procedures."}

@@ -1,0 +1,3 @@
+{{ range $i, $c := hugo.Data.clinics }}
+{{ $.AddPage (dict "path" $c.slug "title" (printf "SmileBay %s" $c.name) "kind" "page" "weight" (add $i 1) "layout" "clinic" "params" (dict "clinic" $c "seo" (printf "SmileBay %s | Dentist in %s, Penang" $c.name $c.area) "description" (printf "SmileBay %s. %s. %s. See the dentists, call or send a WhatsApp message." $c.name $c.address $c.hours))) }}
+{{ end }}

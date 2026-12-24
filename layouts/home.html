@@ -1,0 +1,72 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-text">
+    <h1>Making your smile better, since 1999.</h1>
+    <div><p>Dental implants, Invisalign, crowns and everyday dentistry at eight clinics across Penang.</p><a class="btn" href="#clinics">Find your clinic</a></div>
+  </div>
+  <div class="tiles">
+    {{ partial "img.html" (dict "src" "img/hero.jpg" "w" 2000 "sizes" "(max-width:900px) 100vw, 66vw" "alt" "Four SmileBay dentists at the Weld Quay front desk" "eager" true) }}
+    {{ partial "img.html" (dict "src" "img/explain.jpg" "w" 1200 "sizes" "(max-width:900px) 50vw, 33vw" "alt" "A dentist explaining an X-ray to a patient" "eager" true) }}
+    {{ partial "img.html" (dict "src" "img/building.jpg" "w" 1200 "sizes" "(max-width:900px) 50vw, 33vw" "alt" "The SmileBay Signature building at Weld Quay at sunset" "eager" true) }}
+  </div>
+</section>
+
+<section class="near" id="clinics" data-near>
+  <div class="sea">{{ partial "map.html" . }}
+    <div class="pins">{{ range $i, $c := hugo.Data.clinics }}<button type="button" style="left:{{ .x }}%;top:{{ .y }}%;--i:{{ $i }}" aria-expanded="{{ if eq $i 0 }}true{{ else }}false{{ end }}" aria-controls="at-{{ .slug }}" data-lat="{{ .lat }}" data-lon="{{ .lon }}"{{ if gt .x 80.0 }} class="left"{{ end }}><i></i><span>{{ .name }}</span></button>{{ end }}<a href="/signature/" style="left:57.6%;top:33.1%;--i:7"><i></i><span>Signature</span></a></div>
+    <small>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a></small></div>
+  <div class="side"><h2>Which clinic is near you?</h2><p class="ask">Tap a clinic on the map, or <button type="button" class="locate">find the nearest one</button>.</p><p class="found" role="status"></p>
+    <div class="cards">{{ range $i, $c := hugo.Data.clinics }}{{ $n := .name }}{{ $face := cond (ne (resources.Get (printf "img/clinics/%s.jpg" .slug)) nil) 128 224 }}
+    <article id="at-{{ .slug }}" class="{{ if eq $i 0 }}on{{ end }}{{ if not (resources.Get (printf "img/clinics/%s.jpg" .slug)) }} plainc{{ end }}">{{ with resources.Get (printf "img/clinics/%s.jpg" .slug) }}{{ with .Fill "900x420 webp" }}<img src="{{ .RelPermalink }}" width="900" height="420" alt="Inside the {{ $n }} clinic" loading="lazy">{{ end }}{{ end }}
+      <h3><a href="/our-locations/{{ .slug }}/">{{ .name }}</a></h3><p>{{ .address }}</p><p>{{ .hours }}<span class="now" data-oh="{{ delimit .oh "|" }}"></span></p>
+      <p class="faces">{{ range hugo.Data.doctors }}{{ if in (split .at ", ") $n }}{{ $d := . }}{{ with resources.GetMatch (printf "img/doctors/%v.*" .id) }}{{ with .Fill (printf "%dx%d top webp" $face $face) }}<a href="/our-doctors/{{ $d.slug }}/" title="{{ $d.name }}"><img src="{{ .RelPermalink }}" width="{{ $face }}" height="{{ $face }}" alt="{{ $d.name }}" loading="lazy"></a>{{ end }}{{ end }}{{ end }}{{ end }}</p>
+      <div class="act"><a class="btn" href="https://wa.me/{{ .wa }}" aria-label="WhatsApp {{ .name }}">WhatsApp</a><a class="link" href="{{ .map }}" aria-label="Directions to {{ .name }}">Directions</a></div></article>{{ end }}</div>
+    <p class="note">All branches close on Sundays and public holidays.</p></div>
+</section>
+
+<section class="services" id="services">
+  <div class="ph">{{ partial "img.html" (dict "src" "img/treatment.jpg" "w" 1600 "sizes" "(max-width:900px) 100vw, 45vw" "alt" "A SmileBay dentist and nurse treating a patient") }}</div>
+  <div class="tx">
+    <h2>What we can help with</h2>
+    <dl>
+      <dt><a href="/services/general/">General</a></dt><dd>Check-ups, cleaning, fillings, root canal treatment, dentures and gum care.</dd>
+      <dt><a href="/services/cosmetic/">Cosmetic</a></dt><dd>Smile makeovers, veneers, crowns, whitening, braces and Invisalign.</dd>
+      <dt><a href="/services/surgical/">Surgical</a></dt><dd>Dental implants, wisdom teeth, bone grafts and implant-supported dentures.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="docs" id="dentists">
+  <div class="wrap head"><h2>Meet your dentist</h2><p>Swipe to see everyone, or <a href="/our-doctors/">choose by branch</a>.</p></div>
+  <div class="strip" data-drift tabindex="0" role="group" aria-label="Dentists">
+    {{ range hugo.Data.doctors }}{{ partial "doccard.html" . }}{{ end }}
+  </div>
+</section>
+
+<section class="centres" id="centres">
+  <article>
+    {{ partial "img.html" (dict "src" "img/signature.jpg" "w" 1600 "sizes" "(max-width:900px) 100vw, 60vw" "alt" "The lobby of SmileBay Signature at Weld Quay") }}
+    <div><h2 class="mark">{{ with (resources.Get "img/sig/logo-white.png").Resize "700x webp" }}<span role="img" aria-label="SmileBay Signature" style="--logo:url({{ .RelPermalink }})"></span>{{ end }}</h2><a class="spotlight" href="https://www.google.com/maps/search/?api=1&query=SmileBay+Signature+4+Pengkalan+Weld+George+Town+Penang" aria-label="Directions to Weld Quay, George Town">Weld Quay, George Town</a><p>Our flagship implant centre, for full-mouth rehabilitation, same-day crowns and smile makeovers. The dental lab is in the same building.</p><a class="link" href="/signature/">Visit Signature</a></div>
+  </article>
+  <article class="flip dark">
+    {{ partial "img.html" (dict "src" "img/spec/arch.jpg" "w" 1440 "sizes" "(max-width:900px) 100vw, 60vw" "alt" "A full set of upper teeth held by four implants, on a black background") }}
+    <div><h2 class="mark">{{ with (resources.Get "img/logo-specialist.webp").Resize "700x webp" }}<span role="img" aria-label="SmileBay Specialist" style="--logo:url({{ .RelPermalink }})"></span>{{ end }}</h2><a class="spotlight" href="https://www.google.com/maps/search/?api=1&query=SmileBay+Specialist+Wisma+TTGU+43+Jalan+Maarof+Bangsar" aria-label="Directions to Bangsar, Kuala Lumpur">Bangsar, Kuala Lumpur</a><p>Specialists for difficult cases: failed root canals, failing implants, gum disease and full-mouth work. The aim is to keep your own teeth.</p><a class="link" href="/specialist/">Visit Specialist</a></div>
+  </article>
+</section>
+
+<section class="reviews wrap">
+  <h2>What patients say on Google</h2>
+  <div>
+    <blockquote><p>“Dr Ian made us feel completely at ease throughout the whole process, and we couldn’t be happier with the results.”</p><cite>Edward Birmingham, August 2026</cite></blockquote>
+    <blockquote><p>“The procedures were professional and efficient, and I felt in good hands.”</p><cite>Iavor Koev, April 2026</cite></blockquote>
+    <blockquote><p>“Dr. Lim Han Chuin was very kind and very good at making my root canal a painless experience”</p><cite>Denis Welch, March 2026</cite></blockquote>
+  </div>
+</section>
+
+<section class="wrap pad asks"><h2>Before you visit</h2><div class="faq">{{ range hugo.Data.faq }}<details><summary>{{ .q }}</summary><p>{{ .a | markdownify }}</p></details>{{ end }}</div></section>
+
+<section class="team">{{ partial "img.html" (dict "src" "img/team.jpg" "w" 1920 "alt" "The SmileBay Dental team") }}</section>
+
+<section class="wrap pad" id="blog"><div class="row"><h2>From the blog</h2><a class="link" href="/blog/">All articles</a></div><div class="posts">{{ range first 3 (where site.RegularPages "Section" "blog") }}{{ partial "postcard.html" . }}{{ end }}</div></section>
+{{ end }}
+{{ define "scripts" }}{{ partial "js.html" "home" }}{{ end }}

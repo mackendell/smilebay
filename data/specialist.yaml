@@ -1,0 +1,57 @@
+film:
+  - {photo: img/spec/scan.jpg, name: 3D scan, text: Dr Goo Chui Ling plans a repair on the patient's own scan, alt: Dr Goo Chui Ling pointing at a 3D scan on the wall while a patient watches from the chair}
+  - {photo: img/spec/microscope.jpg, name: Dental microscope, text: Dr Teh Lay Ann works inside canals too small for the eye, alt: Dr Teh Lay Ann working on a tooth through a dental microscope}
+  - {photo: img/treatment.jpg, name: Waterlase laser, text: Dr Victor Goh uses it to treat gums, alt: Dr Victor Goh using a Waterlase laser with a nurse assisting}
+worries:
+  - {q: It still hurts after a root canal, img: teh, name: Dr Teh Lay Ann, does: Endodontist, slug: endodontics, a: "A root canal can fail to heal. Dr Teh looks for the reason, then cleans and seals the tooth again. If infection stays at the root tip, a small operation can remove it."}
+  - {q: My gums bleed, img: goh, name: Dr Victor Goh, does: Periodontist, slug: periodontics, a: "Bleeding can be gum disease, which destroys the bone that holds your teeth, often without pain. Dr Goh treats the gum and the bone under it."}
+  - {q: My teeth are getting shorter, img: goo, name: Dr Goo Chui Ling, does: Prosthodontist, slug: prosthodontics, a: "Grinding and acid wear teeth down. Dr Goo rebuilds them around the way you bite, so the repair can last."}
+  - {q: My implant is giving trouble, img: goh, name: Dr Victor Goh, does: Periodontist, slug: implant-dentistry, a: "Pain, swelling or a bad taste around an implant needs a check. Dr Goh manages complex implant complications, including infection and lost bone."}
+  - {q: The same crown keeps failing, img: goo, name: Dr Goo Chui Ling, does: Prosthodontist, slug: revision-dentistry, a: "No filling, crown or implant is permanent. We find out why the earlier work is failing before we correct it."}
+team:
+  - {img: goo, name: Dr Goo Chui Ling, role: Prosthodontist, plain: Rebuilds worn and missing teeth, text: "UKM graduate, trained as a specialist at NUS. Clinical instructor and former full-time lecturer at UKM. Focuses on worn teeth, patients with no remaining teeth, and complex reconstructions."}
+  - {img: teh, name: Dr Teh Lay Ann, role: Endodontist, plain: Saves teeth with root canal treatment, text: "Holds Memberships in Endodontics from the Royal Colleges of Surgeons of Edinburgh and of England. Treats everything from first root canals to endodontic microsurgery."}
+  - {img: goh, name: Dr Victor Goh, role: Periodontist, plain: Treats gums and the bone around teeth, text: "UKM graduate with a Master of Dental Surgery from HKU, and Senior Clinical Practitioner at the University of Hong Kong. Manages complex implant complications and bone and gum grafting."}
+  - {img: yong-kl, name: Dr Yong Peng San, role: Managing Director, plain: Founder of SmileBay, text: "Founded SmileBay in 1999. A strong believer in conservative dentistry: keep natural teeth, and treat only what is necessary."}
+services:
+  - name: Root canal treatment
+    formal: Endodontics
+    slug: endodontics
+    photo: img/spec/microscope.jpg
+    alt: Dr Teh Lay Ann treating a tooth through a dental microscope
+    text: When the soft pulp inside a tooth is infected, we remove it, clean the canals and seal them, so the tooth can stay.
+    items: [First-time root canal treatment, Retreatment when an earlier root canal has not healed, "Endodontic microsurgery, when infection remains after a root canal", "Vital pulp therapy, to keep the living part of the tooth"]
+  - name: Gum treatment
+    formal: Periodontics
+    slug: periodontics
+    photo: img/treatment.jpg
+    alt: Dr Victor Goh using a Waterlase laser with a nurse assisting
+    text: Gum disease often has no pain or bleeding, so a yearly gum check matters. Left untreated, it destroys the bone that holds your teeth.
+    items: [Scaling and root planing, Guided bone regeneration, Crown lengthening, Gum tissue grafting]
+  - name: Rebuilding teeth
+    formal: Prosthodontics
+    slug: prosthodontics
+    photo: img/spec/goo-consult.webp
+    alt: Dr Goo Chui Ling showing a patient a 3D scan on a laptop
+    text: Long-term solutions for worn, broken and missing teeth, planned around how you bite.
+    items: ["Crowns, bridges, onlays and inlays", Full and partial dentures, Rehabilitation of severely worn teeth, Bite rehabilitation]
+  - name: Implants
+    formal: Implant dentistry
+    slug: implant-dentistry
+    photo: img/spec/arch.jpg
+    alt: A full set of upper teeth held by four implants
+    text: Keeping your own tooth comes first. When an implant is the right answer, it is planned digitally before surgery.
+    items: [Digital planning, Implant surgery, Management of implant complications]
+  - name: Repairing old dental work
+    formal: Revision dentistry
+    slug: revision-dentistry
+    photo: img/explain.jpg
+    alt: A specialist explaining an X-ray to a patient
+    text: No filling, crown or implant is permanent. We find out why earlier work is failing, then correct it.
+    items: [Full assessment of past dental work, A clear explanation of what we find, A personal treatment plan]
+faq:
+  - {q: Is root canal treatment painful?, a: "It is designed to relieve the pain of an infected tooth. With modern techniques and anaesthetics, most patients feel comfortable. Mild sensitivity for a few days afterwards is common."}
+  - {q: How do I know if I need a specialist?, a: "Seeing one is recommended if you have had repeated dental problems, or if your case is complex. Your own dentist can also refer you."}
+  - {q: How many visits will I need?, a: "It depends on your case. Usually there are at least two appointments before treatment starts: one to understand your concerns, and one to go through a detailed plan."}
+  - {q: Can a tooth with a root canal last forever?, a: "It can last many years, sometimes decades, but this is not guaranteed. It depends on the tooth, how well it was sealed, the final crown, and how you care for it."}
+  - {q: Is gum treatment painful?, a: "We apply a numbing gel before the injection. You may feel a brief pinch, and then the area goes numb."}

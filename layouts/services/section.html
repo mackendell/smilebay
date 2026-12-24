@@ -1,0 +1,7 @@
+{{ define "main" }}
+{{ partial "hero.html" (dict "h" "What can we help you with?" "p" "Three kinds of dentistry, at seven clinics across Penang. If you are not sure what you need, start with a check-up." "btn" (dict "u" "/contact-us/" "n" "Book a check-up")) }}
+{{ range $i, $k := slice "general" "cosmetic" "surgical" }}{{ $s := index hugo.Data.services $k }}
+<section class="split{{ if eq $i 1 }} flip{{ end }}">{{ partial "img.html" (dict "src" $s.photo "w" 1400 "sizes" "(max-width:900px) 100vw, 50vw" "alt" $s.alt "eager" (eq $i 0)) }}
+<div><h2>{{ $s.title }}</h2><p>{{ $s.lead }}</p><ul class="tags">{{ range $s.items }}<li><a href="/services/{{ $k }}/#{{ .name | anchorize }}">{{ .name }}</a></li>{{ end }}</ul></div></section>{{ end }}
+{{ partial "cta.html" (dict) }}
+{{ end }}

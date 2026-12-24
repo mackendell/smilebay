@@ -1,0 +1,35 @@
+# SmileBay Dental
+
+> Dental group founded in Penang, Malaysia, in 1999. Eight clinics in Penang, including an implant centre in George Town, and a specialist centre in Bangsar, Kuala Lumpur.
+
+Booking is by WhatsApp or phone. All clinics close on Sundays and public holidays.
+
+## Clinics in Penang
+{{ range hugo.Data.clinics }}
+- [SmileBay {{ .name }}]({{ printf "our-locations/%s/" .slug | absURL }}): {{ .address }}. {{ .hours }}. {{ .phone }}
+{{- end }}
+- [SmileBay Signature]({{ "signature/" | absURL }}): 4 Pengkalan Weld, 10300 George Town. Mon to Sat, 9am to 6pm. +60 11-8888 0188. Dental implants, All-on-4, smile makeovers, in-house dental lab.
+
+## Clinic in Kuala Lumpur
+
+- [SmileBay Specialist]({{ "specialist/" | absURL }}): Level 1, Wisma TTGU, 43 Jalan Maarof, Bangsar, 59000. Mon to Sat, 9am to 6pm. +60 12-502 3310. Endodontist, periodontist and prosthodontist for complex and failed cases.
+
+## Treatments
+{{ range (site.GetPage "/services").RegularPages }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}
+{{- range (site.GetPage "/signature/treatments").RegularPages }}
+- [{{ .Title }} at Signature]({{ .Permalink }}): {{ .Params.lead }}
+{{- end }}
+{{- range (site.GetPage "/specialist/treatments").RegularPages }}
+- [{{ .Title }} at Specialist]({{ .Permalink }}): {{ .Params.lead }}
+{{- end }}
+
+## Dentists
+{{ range hugo.Data.doctors }}
+- [{{ .name }}]({{ printf "our-doctors/%s/" .slug | absURL }}): {{ .focus }}. {{ .at }}
+{{- end }}
+
+## Patients from outside Penang
+
+- [Coming from Kedah, Perlis, Perak or overseas]({{ "visiting-from-outside-penang/" | absURL }})

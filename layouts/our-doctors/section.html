@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{ partial "hero.html" (dict "h" "The people who look after your teeth" "p" "Seventeen dentists. Choose your branch to see who works there." "src" "img/team.jpg" "alt" "The SmileBay Dental team in black uniforms") }}
+<section class="wrap pad">
+<div class="filter" role="group" aria-label="Show dentists by branch"><button type="button" aria-pressed="true" data-b="">All branches</button>{{ range hugo.Data.clinics }}<button type="button" aria-pressed="false" data-b="{{ .name }}">{{ .name }}</button>{{ end }}<button type="button" aria-pressed="false" data-b="Weld Quay">Weld Quay</button></div>
+<div class="docs-grid">{{ range hugo.Data.doctors }}{{ partial "doccard.html" . }}{{ end }}</div>
+</section>
+<section class="split"><div class="noimg"><h2>Need a specialist?</h2><p>For difficult root canals, gum disease or failing implants, our specialists see patients in Bangsar, Kuala Lumpur.</p><a class="link" href="/specialist/">Meet the specialists</a></div>{{ partial "img.html" (dict "src" "img/specialists.jpg" "w" 1440 "sizes" "(max-width:900px) 100vw, 50vw" "alt" "The four SmileBay Specialist doctors") }}</section>
+{{ end }}
+{{ define "scripts" }}{{ partial "js.html" "dentists" }}{{ end }}

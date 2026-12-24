@@ -1,0 +1,1 @@
+<div class="g-rounds">{{ range hugo.Data.signature.rounds }}{{ $i := (resources.Get .img).Fill "700x700 webp" }}<a href="/signature/treatments/{{ .u }}/"><img src="{{ $i.RelPermalink }}" width="700" height="700" alt="" loading="lazy"><strong>{{ .n }}</strong></a>{{ end }}</div>

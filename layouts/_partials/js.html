@@ -1,0 +1,2 @@
+{{- /* Load one script by name. Pages list the ones they need in their "scripts" block. */ -}}
+{{- with resources.Get (printf "js/%s.js" .) | js.Build (dict "minify" true "target" "es2020" "format" "iife") | fingerprint "md5" }}<script src="{{ .RelPermalink }}" defer></script>{{ end -}}

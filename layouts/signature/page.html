@@ -1,0 +1,9 @@
+{{ define "main" }}{{ if .Params.blocks }}
+<section class="g-page{{ with .Params.pos }} {{ . }}{{ end }}">{{ partial "img.html" (dict "src" .Params.img "w" 2200 "alt" .Params.alt "eager" true) }}<div><h1>{{ .Title }}</h1><p>{{ .Params.lead }}</p></div></section>
+{{ partial "blocks.html" . }}
+{{ with .Params.film }}<section class="g-film tall"><video controls playsinline preload="none" width="1280" height="720" src="/media/{{ . }}.mp4" poster="/media/{{ . }}.jpg" aria-label="{{ $.Params.filmalt }}"></video></section>{{ end }}
+{{ partial "g-info.html" . }}
+{{ else }}<section class="g-top post-top"><a class="back" href="/signature/news/">News</a><h1>{{ .Title }}</h1><p><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p></section>
+<article class="read">{{ partial "prose.html" . }}</article>
+<section class="g-news"><div class="g-newshead"><h2>More from the centre</h2><a class="link" href="/signature/news/">All news</a></div><div class="posts">{{ range first 3 (.CurrentSection.RegularPages.ByDate.Reverse | complement (slice .)) }}{{ partial "postcard.html" . }}{{ end }}</div></section>{{ end }}{{ end }}
+{{ define "scripts" }}{{ if not .Params.blocks }}{{ partial "js.html" "viewer" }}{{ end }}{{ end }}

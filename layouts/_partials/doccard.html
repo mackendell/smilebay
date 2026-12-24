@@ -1,0 +1,2 @@
+{{- $m := resources.GetMatch (printf "img/doctors/%v.*" .id) }}
+<a class="doc" href="/our-doctors/{{ .slug }}/" data-at="{{ .at }}"><span class="por">{{ with $m }}{{ $r := .Resize "440x webp" }}{{ if gt .Width .Height }}{{ $r = .Fill (printf "%dx%d top webp" (int (div .Height 1.25)) .Height) }}{{ $r = $r.Resize "440x webp" }}{{ end }}<img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="" loading="lazy">{{ end }}</span><strong>{{ .name }}</strong><span>{{ .focus }}</span><span class="at">{{ .at }}</span></a>

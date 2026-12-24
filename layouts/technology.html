@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ partial "hero.html" (dict "h" "The machines, and what they do for you" "p" "Good equipment helps us see problems early and treat them precisely. What is available differs from branch to branch." "src" "img/treatment.jpg" "alt" "A dentist using the Waterlase laser with a nurse assisting") }}
+{{ range hugo.Data.technology }}<section class="wrap pad"><h2>{{ .group }}</h2><div class="tech">{{ range .items }}{{ $i := resources.GetMatch (printf "img/tech/%s.*" .img) }}{{ $r := $i.Fit "640x440 webp" }}<div><span class="pic"><img src="{{ $r.RelPermalink }}" width="{{ $r.Width }}" height="{{ $r.Height }}" alt="" loading="lazy"></span><h3>{{ .name }}</h3><p>{{ .text }}</p></div>{{ end }}</div></section>{{ end }}
+{{ partial "cta.html" (dict) }}
+{{ end }}

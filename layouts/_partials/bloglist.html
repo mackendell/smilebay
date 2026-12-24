@@ -1,0 +1,3 @@
+<div class="filter wrap" role="navigation" aria-label="Topics"><a href="/blog/"{{ if eq .cur "" }} aria-current="page"{{ end }}>All</a>{{ range $k, $n := site.Params.categories }}<a href="/category/{{ $k }}/"{{ if eq $.cur $k }} aria-current="page"{{ end }}>{{ $n }}</a>{{ end }}</div>
+<section class="wrap posts">{{ range .pag.Pages }}{{ partial "postcard.html" . }}{{ end }}</section>
+{{ if gt .pag.TotalPages 1 }}<nav class="pager wrap" aria-label="Pages">{{ with .pag.Prev }}<a class="link" href="{{ .URL }}">Newer</a>{{ else }}<span></span>{{ end }}<span>Page {{ .pag.PageNumber }} of {{ .pag.TotalPages }}</span>{{ with .pag.Next }}<a class="link" href="{{ .URL }}">Older</a>{{ else }}<span></span>{{ end }}</nav>{{ end }}
