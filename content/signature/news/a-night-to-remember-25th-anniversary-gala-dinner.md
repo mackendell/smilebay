@@ -1,5 +1,6 @@
 ---
 title: "A Night To Remember - 25th Anniversary Gala Dinner"
+slug: "a-night-to-remember-25th-anniversary-gala-dinner"
 draft: false
 date: 2024-06-11T02:20:11.585Z
 description: "For a quarter of a century, our journey has been marked by milestones, challenges, and triumphs. And what better way to commemorate this milestone than with an…"

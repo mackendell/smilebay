@@ -1,5 +1,6 @@
 ---
 title: "Merry Christmas from SmileBay Signature"
+slug: "merry-christmas-from-smilebay-signature"
 draft: false
 date: 2023-12-26T02:32:54.994Z
 description: "Our SmileBay Family gathered to decorate our clinic into a festive atmosphere and prepare for a gift exchange session this Christmas season. 🎄🎄 There’s…"

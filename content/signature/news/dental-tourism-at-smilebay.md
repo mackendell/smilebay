@@ -1,5 +1,6 @@
 ---
 title: "Dental Tourism at SmileBay"
+slug: "dental-tourism-at-smilebay"
 draft: false
 date: 2024-09-23T06:45:05.830Z
 description: "Medical tourism is a surging industry, with patients traveling across the globe to receive the best medical treatments and surgeries. Malaysia’s medical…"

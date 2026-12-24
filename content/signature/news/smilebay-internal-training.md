@@ -1,5 +1,6 @@
 ---
 title: "SmileBay Internal Training"
+slug: "smilebay-internal-training"
 draft: false
 date: 2023-11-17T01:26:13.803Z
 description: "SmileBay believes in the continuous improvement and growth within the company to provide the best for our patients. Thus, employees from all our SmileBay…"

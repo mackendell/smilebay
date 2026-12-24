@@ -1,5 +1,6 @@
 ---
 title: "Same Day Crown Transformation"
+slug: "same-day-crown-transformation"
 draft: false
 date: 2024-08-09T08:27:43.610Z
 description: "When our foreign patient came down from a cruise, he sought urgent dental care for a troubling issue: a cracked tooth filling that caused severe discomfort."

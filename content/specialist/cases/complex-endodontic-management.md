@@ -1,5 +1,6 @@
 ---
 title: "Complex endodontic management"
+slug: "complex-endodontic-management"
 draft: false
 date: 2025-11-26T11:07:06+08:00
 description: "A root canal on the last lower molar, with long roots that curve in several directions."

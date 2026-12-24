@@ -13,6 +13,13 @@ components:
     label: Title
     type: string
     required: true
+  slug:
+    label: Web address (optional)
+    description: "Leave empty and the title is used. To choose your own, use small letters, numbers and dashes, like dental-implant-cost. It must be different from every other page. Do not change it after the post is public, or old links stop working."
+    type: string
+    pattern:
+      regex: "^[a-z0-9]+(-[a-z0-9]+)*$"
+      message: Use small letters, numbers and single dashes only, like dental-implant-cost.
   date:
     label: Date
     description: A date in the future keeps the page hidden.
@@ -65,6 +72,7 @@ content:
           default: { sort: date, order: desc }
         fields:
           - { name: title, component: title }
+          - { name: slug, component: slug }
           - { name: draft, component: draft }
           - { name: date, component: date }
           - { name: description, component: description }
@@ -103,6 +111,7 @@ content:
         view: *list
         fields: &article
           - { name: title, component: title }
+          - { name: slug, component: slug }
           - { name: draft, component: draft }
           - { name: date, component: date }
           - { name: description, component: description }
@@ -136,6 +145,7 @@ content:
         view: *list
         fields:
           - { name: title, component: title }
+          - { name: slug, component: slug }
           - { name: draft, component: draft }
           - { name: date, component: date }
           - { name: description, component: description }

@@ -1,5 +1,6 @@
 ---
 title: "Management of failed implants"
+slug: "management-of-failed-implants"
 draft: false
 date: 2025-11-26T11:30:05+08:00
 description: "A 62-year-old patient had pain and swelling around implants placed six to seven years earlier."

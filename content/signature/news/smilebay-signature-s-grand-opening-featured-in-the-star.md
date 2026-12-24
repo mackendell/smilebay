@@ -1,5 +1,6 @@
 ---
 title: "SmileBay Signature's Grand Opening Featured in The Star"
+slug: "smilebay-signature-s-grand-opening-featured-in-the-star"
 draft: false
 date: 2024-06-27T03:31:36.116Z
 description: "We are featured in The Star! Our Grand Opening Ceremony for SmileBay Signature Advanced Implant Centre was met with great anticipation and enthusiasm from…"

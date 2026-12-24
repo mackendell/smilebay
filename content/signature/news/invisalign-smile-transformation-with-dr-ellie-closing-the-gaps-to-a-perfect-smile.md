@@ -1,5 +1,6 @@
 ---
 title: "Invisalign Smile Transformation with Dr. Ellie: Closing the Gaps to a Perfect Smile"
+slug: "invisalign-smile-transformation-with-dr-ellie-closing-the-gaps-to-a-perfect-smile"
 draft: false
 date: 2025-04-02T08:11:29.658Z
 description: "Every smile deserves to shine with confidence. Troubled by the spacing in his teeth, this patient took the first step towards a transformation with Invisalign,…"

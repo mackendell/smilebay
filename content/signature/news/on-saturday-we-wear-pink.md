@@ -1,5 +1,6 @@
 ---
 title: "On Saturday, We Wear Pink!"
+slug: "on-saturday-we-wear-pink"
 draft: false
 date: 2023-09-08T11:09:22.068Z
 description: "Recently, our SmileBay Family came together for dinner at Rumah Kacha in appreciation for their hard work. All in matching shades of pink, the staffs ended the…"

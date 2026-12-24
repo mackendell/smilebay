@@ -1,5 +1,6 @@
 ---
 title: "Failed Root Canal? Can a Failed Root Canal Be Saved?"
+slug: "can-a-failed-root-canal-be-saved"
 draft: false
 date: 2026-11-03T07:36:20+08:00
 description: "Before You Extract That Tooth, Know Your Options. You've had a root canal treatment before. But now, the same tooth is hurting again, or your dentist has found…"

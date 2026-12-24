@@ -1,5 +1,6 @@
 ---
 title: "Service with A Smile"
+slug: "service-with-a-smile"
 draft: false
 date: 2023-08-08T09:22:33.718Z
 description: "Standing: Amalina (Digital Assistant) Seated (left to right): Leah (Customer Engagement Executive), Sha (Digital Assistant), Huda (Digital Assistant), Kelly…"

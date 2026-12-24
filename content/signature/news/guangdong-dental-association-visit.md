@@ -1,5 +1,6 @@
 ---
 title: "广东省民营牙科协会代表团到访参观"
+slug: "guangdong-dental-association-visit"
 draft: false
 date: 2025-05-06T12:46:11.551Z
 description: "近日，SmileBay 荣幸接待广东省民营牙科协会代表团到访参观。本次来访不仅是中马口腔医疗领域的深入交流，也是对 SmileBay 实践理念与专业文化的一次肯定与共鸣。…"

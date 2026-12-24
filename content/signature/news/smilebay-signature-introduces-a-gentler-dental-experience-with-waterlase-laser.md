@@ -1,5 +1,6 @@
 ---
 title: "SmileBay Signature Introduces A Gentler Dental Experience with Waterlase Laser"
+slug: "smilebay-signature-introduces-a-gentler-dental-experience-with-waterlase-laser"
 draft: false
 date: 2023-11-08T06:42:01.863Z
 description: "In line with our promise for gentler patient-care and ensuring quality dentistry is within reach, SmileBay Signature is introducing Waterlase Dentistry — the…"

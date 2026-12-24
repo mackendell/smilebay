@@ -1,5 +1,6 @@
 ---
 title: "\"Same Day Crown Service Available Only in SmileBay Signature Implant Centre\""
+slug: "same-day-crown-service-available-only-in-smilebay-signature-implant-centre"
 draft: false
 date: 2023-07-30T03:11:00.168Z
 description: "Convenience in its ultimate form without compromising on quality and aesthetics. At SmileBay Signature, our Digital Dental Lab allows us to craft custom-made…"

@@ -1,5 +1,6 @@
 ---
 title: "Endodontic microsurgery"
+slug: "endodontic-microsurgery"
 draft: false
 date: 2025-10-29T03:35:33+08:00
 description: "A lower front tooth stayed infected after a root canal. Surgery at the root tip cleared it."

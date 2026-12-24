@@ -1,5 +1,6 @@
 ---
 title: "Root canal or Dental Implant? A Specialist Guide"
+slug: "root-canal-or-dental-implant"
 draft: false
 date: 2026-07-19T13:25:24+08:00
 description: "Save tooth or dental implant? It's one of the biggest decisions patients face when a damaged or infected tooth needs treatment. "

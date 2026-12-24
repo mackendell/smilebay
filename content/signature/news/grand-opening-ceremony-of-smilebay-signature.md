@@ -1,5 +1,6 @@
 ---
 title: "Grand Opening Ceremony of SmileBay Signature"
+slug: "grand-opening-ceremony-of-smilebay-signature"
 draft: false
 date: 2024-06-11T01:51:05.283Z
 description: "A historical moment was created on 8 June 2024 as SmileBay Signature in collaboration with Dontia Alliance launched the first of its kind one-stop,…"

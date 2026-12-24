@@ -1,5 +1,6 @@
 ---
 title: "Smile Makeover Transformation"
+slug: "smile-makeover-transformation"
 draft: false
 date: 2024-11-13T06:48:41.197Z
 description: "A smile makeover that’s picture-worthy! ✨A lovely patient came to Dr Ian feeling self-conscious about discolored teeth and wanting a fresh, brighter smile. He…"

@@ -1,5 +1,6 @@
 ---
 title: "Happy Birthday, Roza!"
+slug: "happy-birthday-roza"
 draft: false
 date: 2024-12-12T01:18:21.620Z
 description: "To the first face anyone sees when they step into SmileBay Signature - Roza! Celebrating Roza, our amazing customer service executive, on her special day (in…"

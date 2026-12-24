@@ -1,5 +1,6 @@
 ---
 title: "The Implant Looks Fine… So Why Doesn’t It Feel Right? Understanding What Truly Defines a Successful Dental Implant"
+slug: "implant-doesnt-feel-right"
 draft: false
 date: 2026-07-22T05:54:24+08:00
 description: "Dental implants are one of the most reliable ways to replace missing teeth. But a successful implant is about more than simply staying in the bone."

@@ -1,5 +1,6 @@
 ---
 title: "Smile Makeover Journey"
+slug: "smile-makeover-journey"
 draft: false
 date: 2024-04-12T07:43:51.633Z
 description: "From envisioning the perfect smile to crafting it with digital precision, every step counts. Let us walk you through the process for a smile makeover…"

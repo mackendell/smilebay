@@ -1,5 +1,6 @@
 ---
 title: "When Should You See a Dental Specialist Instead of a General Dentist?"
+slug: "when-should-you-see-a-dental-specialist-instead-of-a-general-dentist"
 draft: false
 date: 2026-04-14T11:50:35+08:00
 description: "You should consider seeing a dental specialist when: In these situations, specialists such as endodontists, periodontists, and prosthodontists provide more…"

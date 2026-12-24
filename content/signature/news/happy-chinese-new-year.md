@@ -1,5 +1,6 @@
 ---
 title: "Happy Chinese New Year!"
+slug: "happy-chinese-new-year"
 draft: false
 date: 2024-02-07T01:18:32.643Z
 description: "Adorned with vibrant reds and shimmering golds, SmileBay Signature embraces the festive spirit of Chinese New Year. May this auspicious season bring you…"

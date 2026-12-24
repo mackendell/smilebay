@@ -1,5 +1,6 @@
 ---
 title: "Implant-Supported Denture"
+slug: "implant-supported-denture"
 draft: false
 date: 2024-12-09T06:13:09.793Z
 description: "Dr Ian recently successfully completed a challenging case involving an implant-supported denture for a patient. He used advanced imaging technology to…"
