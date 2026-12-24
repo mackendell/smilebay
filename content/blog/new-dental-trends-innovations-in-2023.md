@@ -1,5 +1,6 @@
 ---
 title: "New Dental Trends & Innovations in 2023"
+draft: false
 date: 2023-01-18T06:47:48+08:00
 lastmod: 2025-03-28T10:21:31+08:00
 slug: new-dental-trends-innovations-in-2023

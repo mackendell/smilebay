@@ -1,5 +1,6 @@
 ---
 title: "Missing a Tooth? Here’s What Happens If You Don’t Replace It"
+draft: false
 date: 2025-03-31T11:00:49+08:00
 lastmod: 2026-12-20T22:16:25+08:00
 slug: missing-tooth-consequences
@@ -60,7 +61,12 @@ Delaying treatment might feel like the cheaper option—but in reality:
 
 At SmileBay Dental, we usually recommend **Straumann Dental Implants** for the most natural, permanent result. Here’s why:
 
-<table style="border-collapse: collapse; width: 0%; height: 160px;"><tbody><tr style="height: 24px;"><td style="width: 25%; height: 24px;"><strong>Feature</strong></td><td style="width: 30.374823%; height: 24px; text-align: center;"><strong>Straumann Implant </strong></td><td style="width: 22.878359%; height: 24px; text-align: center;"><strong> Dental Bridge</strong></td><td style="width: 21.746818%; height: 24px; text-align: center;"><strong> Denture</strong></td></tr><tr style="height: 24px;"><td style="width: 25%; height: 24px;"><strong>Durability</strong></td><td style="width: 30.374823%; height: 24px; text-align: center;"> 10-20+ years(or more)</td><td style="width: 22.878359%; height: 24px; text-align: center;">7-10 years</td><td style="width: 21.746818%; height: 24px; text-align: center;">5-8 years</td></tr><tr style="height: 24px;"><td style="width: 25%; height: 24px;"><strong>Bone Preservation</strong></td><td style="width: 30.374823%; height: 24px; text-align: center;">Yes</td><td style="width: 22.878359%; height: 24px; text-align: center;">No</td><td style="width: 21.746818%; height: 24px; text-align: center;">No</td></tr><tr style="height: 26px;"><td style="width: 25%; height: 26px;"><strong>Comfort</strong></td><td style="width: 30.374823%; height: 26px; text-align: center;">Feels like real tooth</td><td style="width: 22.878359%; height: 26px; text-align: center;">May affect nearby teeth</td><td style="width: 21.746818%; height: 26px; text-align: center;">May feel bulky</td></tr><tr style="height: 24px;"><td style="width: 25%; height: 24px;"><strong>Cost(Long-term)</strong></td><td style="width: 30.374823%; height: 24px; text-align: center;">More upfront, better value</td><td style="width: 22.878359%; height: 24px; text-align: center;">Medium</td><td style="width: 21.746818%; height: 24px; text-align: center;">Lower upfront</td></tr></tbody></table>
+| Feature | Straumann Implant | Dental Bridge | Denture |
+| --- | --- | --- | --- |
+| **Durability** | 10-20+ years(or more) | 7-10 years | 5-8 years |
+| **Bone Preservation** | Yes | No | No |
+| **Comfort** | Feels like real tooth | May affect nearby teeth | May feel bulky |
+| **Cost(Long-term)** | More upfront, better value | Medium | Lower upfront |
 
 We will assess your case thoroughly to recommend the best option for your budget, bone condition, and lifestyle.
 

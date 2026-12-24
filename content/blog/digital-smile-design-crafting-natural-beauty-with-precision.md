@@ -1,5 +1,6 @@
 ---
 title: "Digital Smile Design: Crafting Natural Beauty with Precision"
+draft: false
 date: 2025-03-07T20:17:14+08:00
 lastmod: 2025-03-07T20:29:01+08:00
 slug: digital-smile-design-crafting-natural-beauty-with-precision

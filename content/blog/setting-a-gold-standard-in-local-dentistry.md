@@ -1,5 +1,6 @@
 ---
 title: "Setting A Gold Standard In Local Dentistry"
+draft: false
 date: 2022-08-22T08:32:26+08:00
 lastmod: 2024-01-23T20:24:40+08:00
 slug: setting-a-gold-standard-in-local-dentistry

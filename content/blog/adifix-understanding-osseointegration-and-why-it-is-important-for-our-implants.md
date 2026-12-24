@@ -1,5 +1,6 @@
 ---
 title: "ADIfix: Understanding Osseointegration, And Why It Is Important For Our Implants"
+draft: false
 date: 2022-06-07T06:09:26+08:00
 lastmod: 2025-03-28T10:14:34+08:00
 slug: adifix-understanding-osseointegration-and-why-it-is-important-for-our-implants

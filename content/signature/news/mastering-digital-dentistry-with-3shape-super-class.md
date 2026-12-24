@@ -1,5 +1,6 @@
 ---
 title: "Mastering Digital Dentistry with 3Shape Super Class"
+draft: false
 date: 2023-11-21T06:35:04.295Z
 description: "The famous Albert Einstein quote goes, “Wisdom is not a product of schooling but of the lifelong attempt to acquire it.” We at SmileBay Signature share the…"
 image: "/uploads/sig-7ebe55420392.webp"

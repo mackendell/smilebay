@@ -1,5 +1,6 @@
 ---
 title: "ADIfix : The Next Chapter For A Full Mouth Rehabilitation"
+draft: false
 date: 2022-10-14T07:11:02+08:00
 lastmod: 2024-01-30T13:40:46+08:00
 slug: adifix-the-next-chapter-for-a-full-mouth-rehabilitation

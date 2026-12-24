@@ -1,0 +1,2 @@
+{{- /* A picture by its path. Uploaded phone photos are turned the right way up. Empty when there is no such picture. */ -}}
+{{- $p := "" }}{{ with . }}{{ with resources.Get . }}{{ $p = . }}{{ if and (eq .MediaType.SubType "jpeg") (in .Name "uploads/") }}{{ $p = . | images.Filter images.AutoOrient }}{{ end }}{{ end }}{{ end }}{{ return $p }}

@@ -1,5 +1,6 @@
 ---
 title: "Tooth Sensitivity: Why It Happens and What You Can Do About It"
+draft: false
 date: 2025-07-02T12:00:51+08:00
 lastmod: 2025-05-19T15:00:07+08:00
 slug: tooth-sensitivity-treatment-penang

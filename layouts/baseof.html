@@ -11,7 +11,7 @@
 <link rel="canonical" href="{{ $url }}">
 <meta property="og:title" content="{{ $t }}"><meta property="og:description" content="{{ $d }}"><meta property="og:url" content="{{ $url }}"><meta property="og:type" content="{{ if and .IsPage (gt .Date.Year 1900) }}article{{ else }}website{{ end }}">
 {{- $card := printf "share-%s.jpg" (.Params.brand | default "main") | absURL }}{{ $cw := 1200 }}{{ $ch := 630 }}{{ $ct := "image/jpeg" }}
-{{- if and .IsPage (gt .Date.Year 1900) }}{{ with .Params.image }}{{ with resources.Get . }}{{ with .Fit "1200x1200 jpg" }}{{ $card = .Permalink }}{{ $cw = .Width }}{{ $ch = .Height }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{- if and .IsPage (gt .Date.Year 1900) }}{{ with .Params.image }}{{ with partial "photo.html" . }}{{ with .Fit "1200x1200 jpg" }}{{ $card = .Permalink }}{{ $cw = .Width }}{{ $ch = .Height }}{{ end }}{{ end }}{{ end }}{{ end }}
 <meta property="og:site_name" content="{{ $site }}"><meta property="og:locale" content="en_MY">
 <meta property="og:image" content="{{ $card }}"><meta property="og:image:type" content="{{ $ct }}"><meta property="og:image:width" content="{{ $cw }}"><meta property="og:image:height" content="{{ $ch }}"><meta property="og:image:alt" content="{{ $t }}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ $t }}"><meta name="twitter:description" content="{{ $d }}"><meta name="twitter:image" content="{{ $card }}">

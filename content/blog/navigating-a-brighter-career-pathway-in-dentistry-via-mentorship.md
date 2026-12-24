@@ -1,5 +1,6 @@
 ---
 title: "Navigating a Brighter Career Pathway in Dentistry via Mentorship"
+draft: false
 date: 2023-09-07T07:05:36+08:00
 lastmod: 2024-01-30T20:40:03+08:00
 slug: navigating-a-brighter-career-pathway-in-dentistry-via-mentorship

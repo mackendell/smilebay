@@ -1,5 +1,6 @@
 ---
 title: "Embracing The Dental Experience at SmileBay"
+draft: false
 date: 2022-01-28T09:09:44+08:00
 lastmod: 2024-01-25T20:14:18+08:00
 slug: embracing-the-dental-experience-at-smilebay
@@ -31,4 +32,4 @@ At SmileBay Dental, we believe in honesty and open communication to help patient
 
 A positive dental patient experience can help patients continue to seek the dental care they require. At SmileBay Dental, we strive to make coming to the dentist a pleasant and enjoyable experience for our patients.
 
-If you are looking for a new dentist in Penang, Malaysia, we would be delighted to assist you. [Contact us at +604-640 2673](<tel:604-640 2673>) or make an [appointment online](/contact-us/) for additional information.
+If you are looking for a new dentist in Penang, Malaysia, we would be delighted to assist you. [Contact us at +604-640 2673](tel:+6046402673) or make an [appointment online](/contact-us/) for additional information.

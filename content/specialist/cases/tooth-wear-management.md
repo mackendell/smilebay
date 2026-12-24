@@ -1,5 +1,6 @@
 ---
 title: "Tooth wear management"
+draft: false
 date: 2025-11-26T10:10:09+08:00
 description: "A 52-year-old patient whose teeth were getting shorter from grinding and acid."
 image: "/uploads/spec-25.webp"

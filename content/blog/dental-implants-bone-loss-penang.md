@@ -1,5 +1,6 @@
 ---
 title: "Can You Get Dental Implants If You Have Bone Loss?"
+draft: false
 date: 2026-08-19T11:27:27+08:00
 lastmod: 2026-08-19T11:30:43+08:00
 slug: dental-implants-bone-loss-penang

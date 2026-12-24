@@ -1,5 +1,6 @@
 ---
 title: "Delivering Seamless Patient Care & Experiences Every Time"
+draft: false
 date: 2023-01-06T05:22:18+08:00
 lastmod: 2024-01-29T20:56:39+08:00
 slug: delivering-seamless-patient-care-experiences-every-time

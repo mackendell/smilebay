@@ -1,5 +1,6 @@
 ---
 title: "Bad Breath? 5 Surprising Causes (And How Your Dentist Can Help)"
+draft: false
 date: 2025-06-25T12:00:06+08:00
 lastmod: 2026-12-20T22:16:07+08:00
 slug: bad-breath-causes-penang

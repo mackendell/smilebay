@@ -1,5 +1,6 @@
 ---
 title: "Veneers, Bonding or Crowns: Which Is Better for Front Teeth?"
+draft: false
 date: 2026-11-18T11:30:19+08:00
 lastmod: 2026-08-21T14:03:47+08:00
 slug: veneers-bonding-crowns-front-teeth-penang

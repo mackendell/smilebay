@@ -1,5 +1,6 @@
 ---
 title: "Do I Need a Root Canal or an Extraction? How to Decide"
+draft: false
 date: 2025-07-09T12:00:46+08:00
 lastmod: 2025-05-20T13:26:36+08:00
 slug: root-canal-vs-extraction-penang
@@ -62,7 +63,14 @@ After extraction, we’ll recommend options to replace the missing tooth, such a
 
 ### Root Canal vs Extraction: Pros & Cons
 
-<table style="border-collapse: collapse; width: 100%; height: 162px;"><tbody><tr style="height: 18px;"><td style="width: 33.3333%; height: 18px;"><strong>Feature</strong></td><td style="width: 33.3333%; height: 18px;"><strong>Root Canal Treatment</strong></td><td style="width: 33.3333%; height: 18px;"><strong>Tooth Extraction</strong></td></tr><tr style="height: 24px;"><td style="width: 33.3333%; height: 24px;"><strong>Goal</strong></td><td style="width: 33.3333%; height: 24px;">Save the natural tooth</td><td style="width: 33.3333%; height: 24px;">Remove the tooth entirely</td></tr><tr style="height: 24px;"><td style="width: 33.3333%; height: 24px;"><strong>Procedure</strong></td><td style="width: 33.3333%; height: 24px;">Cleaning &amp; sealing</td><td style="width: 33.3333%; height: 24px;">Simple or surgical removal</td></tr><tr style="height: 24px;"><td style="width: 33.3333%; height: 24px;"><strong>Recovery Time</strong></td><td style="width: 33.3333%; height: 24px;">1-2 days</td><td style="width: 33.3333%; height: 24px;">2-7 days</td></tr><tr style="height: 24px;"><td style="width: 33.3333%; height: 24px;"><strong>Need for crown</strong></td><td style="width: 33.3333%; height: 24px;">Yes (to protect tooth)</td><td style="width: 33.3333%; height: 24px;">No (but may need replacement)</td></tr><tr style="height: 24px;"><td style="width: 33.3333%; height: 24px;"><strong>Long-term cost</strong></td><td style="width: 33.3333%; height: 24px;">May be lower if crown lasts</td><td style="width: 33.3333%; height: 24px;">May be higher if implant needed</td></tr><tr style="height: 24px;"><td style="width: 33.3333%; height: 24px;"><strong>Jawbone health</strong></td><td style="width: 33.3333%; height: 24px;">Maintained</td><td style="width: 33.3333%; height: 24px;">Bone loss likely if not replaced</td></tr></tbody></table>
+| Feature | Root Canal Treatment | Tooth Extraction |
+| --- | --- | --- |
+| **Goal** | Save the natural tooth | Remove the tooth entirely |
+| **Procedure** | Cleaning &amp; sealing | Simple or surgical removal |
+| **Recovery Time** | 1-2 days | 2-7 days |
+| **Need for crown** | Yes (to protect tooth) | No (but may need replacement) |
+| **Long-term cost** | May be lower if crown lasts | May be higher if implant needed |
+| **Jawbone health** | Maintained | Bone loss likely if not replaced |
 
 *If the tooth can be saved, a root canal is usually the healthier, longer-term choice.*
 

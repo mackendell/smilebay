@@ -1,5 +1,6 @@
 ---
 title: "Prioritising Patient Care from End to End"
+draft: false
 date: 2023-06-26T01:59:12+08:00
 lastmod: 2024-01-30T12:13:52+08:00
 slug: prioritising-patient-care-from-end-to-end

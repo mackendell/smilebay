@@ -1,5 +1,6 @@
 ---
 title: "How Many Teeth Need Veneers for a Smile Makeover?"
+draft: false
 date: 2026-11-25T11:30:16+08:00
 lastmod: 2026-12-03T16:57:37+08:00
 slug: how-many-teeth-need-veneers-for-a-smile-makeover

@@ -1,5 +1,6 @@
 ---
 title: "Fix Your Teeth with ADIfix!"
+draft: false
 date: 2022-08-03T07:46:20+08:00
 lastmod: 2025-03-28T10:19:22+08:00
 slug: fix-your-teeth-with-adifix

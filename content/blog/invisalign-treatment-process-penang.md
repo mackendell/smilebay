@@ -1,5 +1,6 @@
 ---
 title: "What Happens During Invisalign Treatment? From Your First Scan to Retainers"
+draft: false
 date: 2026-08-26T11:30:41+08:00
 lastmod: 2026-08-21T13:55:50+08:00
 slug: invisalign-treatment-process-penang

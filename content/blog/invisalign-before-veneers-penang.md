@@ -1,5 +1,6 @@
 ---
 title: "Do I Need Invisalign Before Veneers? Here’s How Dentists Decide."
+draft: false
 date: 2026-11-11T11:30:51+08:00
 lastmod: 2026-08-21T13:53:34+08:00
 slug: invisalign-before-veneers-penang

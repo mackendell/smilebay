@@ -1,5 +1,6 @@
 ---
 title: "How Stress Affects Your Teeth: The Hidden Link You Didn’t Know"
+draft: false
 date: 2025-07-24T12:00:52+08:00
 lastmod: 2025-06-16T14:56:03+08:00
 slug: stress-and-oral-health

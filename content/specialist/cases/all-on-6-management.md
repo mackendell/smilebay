@@ -1,5 +1,6 @@
 ---
 title: "All-on-6 management"
+draft: false
 date: 2025-11-26T11:42:48+08:00
 description: "A 61-year-old patient could not eat properly with a denture and moved to fixed teeth on implants."
 image: "/uploads/spec-card-image.webp"

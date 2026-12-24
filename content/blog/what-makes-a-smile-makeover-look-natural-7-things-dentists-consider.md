@@ -1,5 +1,6 @@
 ---
 title: "What Makes a Smile Makeover Look Natural? 7 Things Dentists Consider."
+draft: false
 date: 2026-11-04T11:30:10+08:00
 lastmod: 2026-08-21T13:54:19+08:00
 slug: what-makes-a-smile-makeover-look-natural-7-things-dentists-consider

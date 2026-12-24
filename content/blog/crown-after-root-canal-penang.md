@@ -1,5 +1,6 @@
 ---
 title: "Do You Need a Crown After Root Canal Treatment?"
+draft: false
 date: 2026-10-14T11:30:17+08:00
 lastmod: 2026-08-21T13:55:12+08:00
 slug: crown-after-root-canal-penang

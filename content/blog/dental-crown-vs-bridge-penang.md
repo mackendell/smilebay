@@ -1,5 +1,6 @@
 ---
 title: "Dental Crown or Dental Bridge: Which One Do You Need?"
+draft: false
 date: 2026-09-23T11:30:46+08:00
 lastmod: 2026-08-21T13:55:39+08:00
 slug: dental-crown-vs-bridge-penang

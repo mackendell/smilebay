@@ -1,5 +1,6 @@
 ---
 title: "How Long Does a Dental Implant Take to Heal?"
+draft: false
 date: 2026-09-02T11:30:38+08:00
 lastmod: 2026-08-19T12:26:53+08:00
 slug: dental-implant-healing-time-penang

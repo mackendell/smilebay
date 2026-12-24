@@ -1,5 +1,6 @@
 ---
 title: "Your First Dental Implant Visit: What Really Happens & How to Prepare"
+draft: false
 date: 2025-04-16T12:00:41+08:00
 lastmod: 2026-12-20T22:15:35+08:00
 slug: dental-implant-consultation-penang

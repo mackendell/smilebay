@@ -1,5 +1,6 @@
 ---
 title: "What Is X-Guide Dental Implant Surgery? How 3D Navigation Works"
+draft: false
 date: 2026-09-16T11:30:45+08:00
 lastmod: 2026-08-19T13:04:09+08:00
 slug: x-guide-dental-implant-surgery-penang

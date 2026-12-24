@@ -1,5 +1,6 @@
 ---
 title: "Bridal Smile Makeover: Overcoming Dental Anxiety for a Radiant Wedding Day Smile with Dr. Liew XY"
+draft: false
 date: 2025-04-02T08:15:48.106Z
 description: "Every bride dreams of a perfect wedding smile, but dental issues can affect confidence. One of our patients struggled with decayed, yellowish, and uneven…"
 image: "/uploads/sig-4384aeac261d.webp"

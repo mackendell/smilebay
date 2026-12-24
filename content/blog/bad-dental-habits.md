@@ -1,5 +1,6 @@
 ---
 title: "5 Surprising Habits That Could Be Damaging Your Teeth Without You Knowing"
+draft: false
 date: 2025-03-25T13:55:19+08:00
 lastmod: 2025-03-26T13:59:52+08:00
 slug: bad-dental-habits

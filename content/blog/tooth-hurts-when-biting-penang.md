@@ -1,5 +1,6 @@
 ---
 title: "Why Does My Tooth Hurt When I Bite Down? 7 Possible Reasons"
+draft: false
 date: 2026-12-02T11:30:57+08:00
 lastmod: 2026-08-21T14:14:28+08:00
 slug: tooth-hurts-when-biting-penang

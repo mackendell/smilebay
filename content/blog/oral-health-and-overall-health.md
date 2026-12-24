@@ -1,5 +1,6 @@
 ---
 title: "How Your Oral Health Affects Your Whole Body: What Most People Don’t Know"
+draft: false
 date: 2025-05-07T12:00:29+08:00
 lastmod: 2026-12-20T22:16:16+08:00
 slug: oral-health-and-overall-health

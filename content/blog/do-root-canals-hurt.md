@@ -1,5 +1,6 @@
 ---
 title: "Do root canals hurt? Here’s the unfiltered truth"
+draft: false
 date: 2024-10-22T16:22:00+08:00
 lastmod: 2024-10-22T16:22:00+08:00
 slug: do-root-canals-hurt

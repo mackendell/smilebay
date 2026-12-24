@@ -1,5 +1,6 @@
 ---
 title: "Embracing the Growth in Malaysia’s Dentistry with SmileBay Academy"
+draft: false
 date: 2023-05-16T07:57:39+08:00
 lastmod: 2024-01-30T12:27:27+08:00
 slug: embracing-the-growth-in-malaysias-dentistry-with-smilebay-academy

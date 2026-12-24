@@ -1,5 +1,6 @@
 ---
 title: "Loose Dentures? 4 Reasons They Happen and How to Fix Them Fast"
+draft: false
 date: 2025-05-28T12:00:39+08:00
 lastmod: 2025-04-24T09:59:36+08:00
 slug: loose-dentures-penang-fix

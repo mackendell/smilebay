@@ -1,5 +1,6 @@
 ---
 title: "Do All Wisdom Teeth Need to Be Removed?"
+draft: false
 date: 2026-10-07T11:30:37+08:00
 lastmod: 2026-08-21T13:21:58+08:00
 slug: wisdom-tooth-removal-penang

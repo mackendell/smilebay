@@ -1,5 +1,6 @@
 ---
 title: "Navigating the Midpoint"
+draft: false
 date: 2024-07-25T01:27:58.277Z
 description: "As we cross the midpoint of 2024, we celebrate our achievements and look forward to what lies ahead. Thank you for being part of our story and journeying with…"
 image: "/uploads/sig-4776011dc824.webp"

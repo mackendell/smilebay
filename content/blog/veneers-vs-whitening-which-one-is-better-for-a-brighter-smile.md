@@ -1,5 +1,6 @@
 ---
 title: "Veneers vs Whitening: Which One is Better for a Brighter Smile?"
+draft: false
 date: 2025-11-12T12:00:28+08:00
 lastmod: 2025-08-18T15:33:54+08:00
 slug: veneers-vs-whitening-which-one-is-better-for-a-brighter-smile

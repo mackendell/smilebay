@@ -8,7 +8,7 @@ pagerSize = 12
 [taxonomies]
 category = "categories"
 [permalinks.page]
-blog = "/:slug/"
+blog = "/:slugorcontentbasename/"
 [permalinks.term]
 categories = "/category/:slug/"
 [imaging.webp]

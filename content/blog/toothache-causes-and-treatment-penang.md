@@ -1,5 +1,6 @@
 ---
 title: "Toothache Pain? 5 Warning Signs It Could Be Serious"
+draft: false
 date: 2025-05-21T12:00:13+08:00
 lastmod: 2026-12-20T22:16:14+08:00
 slug: toothache-causes-and-treatment-penang

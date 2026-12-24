@@ -1,5 +1,6 @@
 ---
 title: "Drug-influenced gingiva overgrowth management"
+draft: false
 date: 2025-11-26T11:19:51+08:00
 description: "A 65-year-old patient on long-term medication had gums so swollen that chewing was impossible."
 image: "/uploads/spec-gum-laser.jpg"

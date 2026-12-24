@@ -1,5 +1,6 @@
 ---
 title: "Smilefix: THE AESTHETICALLY HEALTHY CHOICE"
+draft: false
 date: 2022-08-03T07:36:59+08:00
 lastmod: 2024-01-25T20:18:22+08:00
 slug: smilefix-the-aesthetically-healthy-choice

@@ -1,5 +1,6 @@
 ---
 title: "SmileBay Awarded the CHT Award 2024"
+draft: false
 date: 2024-07-19T08:13:02.985Z
 description: "As a testament to SmileBay’s unwavering dedication to excellence, we are proud to announce that we have been awarded the CHT Award."
 image: "/uploads/sig-d1a59cb267ad.webp"

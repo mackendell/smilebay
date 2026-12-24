@@ -1,0 +1,178 @@
+# Setup for the blog editor at app.pagescms.org
+media:
+  - name: pictures
+    label: Pictures
+    input: assets/uploads
+    output: /uploads
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 8MB
+
+components:
+  title:
+    label: Title
+    type: string
+    required: true
+  date:
+    label: Date
+    description: A date in the future keeps the page hidden.
+    type: date
+    required: true
+    options:
+      time: true
+      timezone: Asia/Kuala_Lumpur
+      format: "yyyy-MM-dd'T'HH:mm:ssXXX"
+  description:
+    label: Short summary
+    description: One or two sentences. Google and the list pages show this.
+    type: text
+    required: true
+  image:
+    label: Main picture
+    description: Use a wide photo, not a tall one. JPG, PNG or WebP, up to 8 MB.
+    type: image
+  draft:
+    label: Keep hidden
+    description: On means nobody can see it. Turn it off when it is ready, then save.
+    type: boolean
+    default: true
+  body:
+    label: Text
+    description: "Do not start a line with **Dr.** or **Mr.** (with a dot). Write Dr Yong, without the dot."
+    type: rich-text
+    options:
+      preserve: [hugo-shortcodes]
+
+content:
+  - name: dental
+    label: SmileBay Dental
+    type: group
+    items:
+      - name: blog
+        label: Blog
+        type: collection
+        path: content/blog
+        exclude: [_index.md]
+        subfolders: false
+        filename: "{primary}.md"
+        create: { label: Write a new post }
+        operations: { rename: false, delete: false }
+        view: &list
+          fields: [image, title, date, draft]
+          primary: title
+          sort: [date, title]
+          search: [title, description]
+          default: { sort: date, order: desc }
+        fields:
+          - { name: title, component: title }
+          - { name: draft, component: draft }
+          - { name: date, component: date }
+          - { name: description, component: description }
+          - { name: image, component: image }
+          - name: categories
+            label: Topic
+            type: select
+            default: [general]
+            options:
+              multiple: true
+              values:
+                - { value: general, label: General }
+                - { value: advance-dental-implant, label: Dental implants }
+                - { value: smile-makeover, label: Smile makeover }
+                - { value: technology-techniques, label: Technology }
+                - { value: digital-dental-lab, label: Digital dental lab }
+          - { name: body, component: body }
+          - name: seo
+            label: Title for Google (optional)
+            description: Leave empty to use the normal title.
+            type: string
+
+  - name: signature
+    label: SmileBay Signature
+    type: group
+    items:
+      - name: news
+        label: News
+        type: collection
+        path: content/signature/news
+        exclude: [_index.md]
+        subfolders: false
+        filename: "{primary}.md"
+        create: { label: Write a news post }
+        operations: { rename: false, delete: false }
+        view: *list
+        fields: &article
+          - { name: title, component: title }
+          - { name: draft, component: draft }
+          - { name: date, component: date }
+          - { name: description, component: description }
+          - { name: image, component: image }
+          - { name: body, component: body }
+
+  - name: specialist
+    label: SmileBay Specialist
+    type: group
+    items:
+      - name: articles
+        label: Articles
+        type: collection
+        path: content/specialist/articles
+        exclude: [_index.md]
+        subfolders: false
+        filename: "{primary}.md"
+        create: { label: Write a new article }
+        operations: { rename: false, delete: false }
+        view: *list
+        fields: *article
+      - name: cases
+        label: Patient cases
+        type: collection
+        path: content/specialist/cases
+        exclude: [_index.md]
+        subfolders: false
+        filename: "{primary}.md"
+        create: { label: Add a patient case }
+        operations: { rename: false, delete: false }
+        view: *list
+        fields:
+          - { name: title, component: title }
+          - { name: draft, component: draft }
+          - { name: date, component: date }
+          - { name: description, component: description }
+          - name: did
+            label: What we did
+            description: One or two sentences.
+            type: text
+          - name: age
+            label: Patient's age
+            type: number
+            options: { min: 0, max: 120 }
+          - { name: image, component: image }
+          - name: before
+            label: X-ray before
+            description: Add both X-rays to show them side by side.
+            type: image
+          - name: after
+            label: X-ray after
+            type: image
+          - name: afterlabel
+            label: Words on the after X-ray
+            description: For example, After 2 years.
+            type: string
+          - name: clinical
+            label: Has close-up clinical photos
+            description: Shows a short warning at the top of the page.
+            type: boolean
+            default: true
+          - { name: body, component: body }
+
+settings:
+  config: false
+  content:
+    merge: true
+  commit:
+    templates:
+      create: "Add {filename}"
+      update: "Update {filename}"
+      delete: "Delete {filename}"
+      rename: "Rename {oldFilename}"

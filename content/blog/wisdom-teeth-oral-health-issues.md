@@ -1,5 +1,6 @@
 ---
 title: "Wisdom Teeth & Oral Health Issues"
+draft: false
 date: 2022-08-22T08:42:38+08:00
 lastmod: 2025-03-28T10:13:06+08:00
 slug: wisdom-teeth-oral-health-issues

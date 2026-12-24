@@ -1,5 +1,6 @@
 ---
 title: "Transforming Comfort and Confidence: The Journey to a Suction Effective Mandibular Complete Denture (SEMCD)"
+draft: false
 date: 2024-10-03T14:18:41+08:00
 lastmod: 2024-10-03T14:20:19+08:00
 slug: transforming-comfort-and-confidence-the-journey-to-a-suction-effective-mandibular-complete-denture-semcd

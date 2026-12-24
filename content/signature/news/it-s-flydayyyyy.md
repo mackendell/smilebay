@@ -1,5 +1,6 @@
 ---
 title: "It's FlyDayyyyy!"
+draft: false
 date: 2023-08-18T16:59:13.458Z
 description: "After an exhausted week, our SmileBay Family wrapped up the week with smiles and laughter! At SmileBay Signature, we believe that the success of a dental…"
 image: "/uploads/sig-d45101a0e722.webp"

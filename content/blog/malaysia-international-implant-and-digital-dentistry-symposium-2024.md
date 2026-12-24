@@ -1,5 +1,6 @@
 ---
 title: "Malaysia International Implant and Digital Dentistry Symposium 2024"
+draft: false
 date: 2024-10-18T16:30:26+08:00
 lastmod: 2024-10-18T16:31:33+08:00
 slug: malaysia-international-implant-and-digital-dentistry-symposium-2024

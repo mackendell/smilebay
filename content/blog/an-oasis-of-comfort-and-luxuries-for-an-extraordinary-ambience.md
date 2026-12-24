@@ -1,5 +1,6 @@
 ---
 title: "An Oasis of Comfort and Luxuries for an Extraordinary Ambience"
+draft: false
 date: 2022-11-28T04:59:52+08:00
 lastmod: 2024-01-30T12:50:02+08:00
 slug: an-oasis-of-comfort-and-luxuries-for-an-extraordinary-ambience
@@ -17,7 +18,7 @@ In our attempt to make a good impression, one of the first things we did was get
 
 ### A Welcoming Environment For All
 
-Mr. Nawarat  Ailuan came to SmileBay for a tooth extraction and was amazed at the extraordinary ambience before him.
+Mr Nawarat  Ailuan came to SmileBay for a tooth extraction and was amazed at the extraordinary ambience before him.
 
 “I was very happy with my experience at SmileBay Dental Surgery and highly recommended them. The clinic is large and modern, so you definitely won’t feel like you’re walking into the typical clinic. I’ve always been wary about tooth extraction procedures, and the soft music and TV screen on the ceiling above me helped a lot in taking my mind off my anxiety. What’s more, the doctors and staff were all great!” he shared.
 

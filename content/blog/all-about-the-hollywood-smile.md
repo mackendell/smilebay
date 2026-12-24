@@ -1,5 +1,6 @@
 ---
 title: "All About the Hollywood Smile"
+draft: false
 date: 2024-10-03T14:28:27+08:00
 lastmod: 2024-10-03T14:28:27+08:00
 slug: all-about-the-hollywood-smile

@@ -1,5 +1,6 @@
 ---
 title: "Dental Implant or Bridge for One Missing Tooth: How Do You Choose?"
+draft: false
 date: 2026-12-16T11:30:49+08:00
 lastmod: 2026-08-21T14:27:19+08:00
 slug: dental-implant-vs-bridge-missing-tooth-penang

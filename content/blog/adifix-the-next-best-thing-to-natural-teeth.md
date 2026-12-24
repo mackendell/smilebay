@@ -1,5 +1,6 @@
 ---
 title: "ADIfix : The Next Best Thing To Natural Teeth"
+draft: false
 date: 2022-10-21T00:00:28+08:00
 lastmod: 2024-01-30T13:35:00+08:00
 slug: adifix-the-next-best-thing-to-natural-teeth

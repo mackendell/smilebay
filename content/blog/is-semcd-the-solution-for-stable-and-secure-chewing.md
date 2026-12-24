@@ -1,5 +1,6 @@
 ---
 title: "Is SEMCD The Solution for Stable and Secure Chewing?"
+draft: false
 date: 2024-12-19T15:58:17+08:00
 lastmod: 2024-12-19T16:00:17+08:00
 slug: is-semcd-the-solution-for-stable-and-secure-chewing

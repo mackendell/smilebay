@@ -1,5 +1,6 @@
 ---
 title: "Why More People Are Choosing Implant-Supported Dentures?"
+draft: false
 date: 2024-11-19T09:59:10+08:00
 lastmod: 2024-11-19T09:59:10+08:00
 slug: why-more-people-are-choosing-implant-supported-dentures

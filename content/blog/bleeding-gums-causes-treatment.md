@@ -1,5 +1,6 @@
 ---
 title: "Bleeding Gums? 6 Common Causes and How to Treat Them Early"
+draft: false
 date: 2025-04-23T12:00:03+08:00
 lastmod: 2026-12-20T22:16:20+08:00
 slug: bleeding-gums-causes-treatment

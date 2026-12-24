@@ -1,5 +1,6 @@
 ---
 title: "Give Back A Smile CSR Closing Ceremony"
+draft: false
 date: 2024-10-07T13:38:32+08:00
 lastmod: 2024-10-07T13:38:32+08:00
 slug: give-back-a-smile-csr-closing-ceremony

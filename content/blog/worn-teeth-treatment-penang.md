@@ -1,5 +1,6 @@
 ---
 title: "When Worn Teeth Wear You Down — And How a Smile Can Be Restored"
+draft: false
 date: 2026-01-21T10:18:58+08:00
 lastmod: 2026-01-21T10:19:14+08:00
 slug: worn-teeth-treatment-penang

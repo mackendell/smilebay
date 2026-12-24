@@ -1,5 +1,6 @@
 ---
 title: "SMILEfix: Maximum Smile Transformation with Minimal Veneer Treatment"
+draft: false
 date: 2022-06-20T01:09:46+08:00
 lastmod: 2024-01-24T14:31:48+08:00
 slug: smilefix-maximum-smile-transformation-with-minimal-veneer-treatment

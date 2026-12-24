@@ -1,0 +1,2 @@
+{{- /* True when a case has both X-ray pictures */ -}}
+{{- $ok := false }}{{ with .Params.before }}{{ with partial "photo.html" . }}{{ with $.Params.after }}{{ with partial "photo.html" . }}{{ $ok = true }}{{ end }}{{ end }}{{ end }}{{ end }}{{ return $ok }}

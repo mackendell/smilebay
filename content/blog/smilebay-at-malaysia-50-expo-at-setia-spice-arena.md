@@ -1,5 +1,6 @@
 ---
 title: "SmileBay at Malaysia 50+ Expo at Setia Spice Arena"
+draft: false
 date: 2024-10-30T16:42:32+08:00
 lastmod: 2024-10-30T16:42:32+08:00
 slug: smilebay-at-malaysia-50-expo-at-setia-spice-arena

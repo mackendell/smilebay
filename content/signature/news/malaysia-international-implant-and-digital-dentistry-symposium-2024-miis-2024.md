@@ -1,5 +1,6 @@
 ---
 title: "Malaysia International Implant and Digital Dentistry Symposium 2024 (MIIS 2024)"
+draft: false
 date: 2024-10-18T09:16:34.854Z
 description: "Our SmileBay dentists recently participated in the Malaysia International Implant and Digital Dentistry Symposium 2024, which offered a wealth of knowledge on…"
 image: "/uploads/sig-8b8dfd967eb2.webp"

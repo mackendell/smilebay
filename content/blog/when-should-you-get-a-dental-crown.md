@@ -1,5 +1,6 @@
 ---
 title: "When Should You Get a Dental Crown?"
+draft: false
 date: 2024-10-02T14:18:04+08:00
 lastmod: 2024-10-02T14:19:26+08:00
 slug: when-should-you-get-a-dental-crown

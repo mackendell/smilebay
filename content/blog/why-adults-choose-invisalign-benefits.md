@@ -1,5 +1,6 @@
 ---
 title: "Smile Better: Why Invisalign Is Adults’ Top Choice"
+draft: false
 date: 2025-08-13T11:31:19+08:00
 lastmod: 2026-12-20T22:16:01+08:00
 slug: why-adults-choose-invisalign-benefits

@@ -1,5 +1,6 @@
 ---
 title: "Do I Really Need a Dental Check-Up If Nothing Hurts?"
+draft: false
 date: 2026-12-09T11:30:51+08:00
 lastmod: 2026-08-21T14:20:29+08:00
 slug: dental-check-up-no-pain-penang

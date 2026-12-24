@@ -1,5 +1,6 @@
 ---
 title: "ADIfix @ SmileBay: The Perfect Choice"
+draft: false
 date: 2022-04-21T03:46:17+08:00
 lastmod: 2024-01-25T20:03:18+08:00
 slug: adifix-smilebay-the-perfect-choice

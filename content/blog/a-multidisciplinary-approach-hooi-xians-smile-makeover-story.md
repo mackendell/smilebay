@@ -1,5 +1,6 @@
 ---
 title: "A Multidisciplinary Approach – Hooi Xian’s Smile Makeover Story"
+draft: false
 date: 2024-11-06T10:33:33+08:00
 lastmod: 2024-11-06T10:33:33+08:00
 slug: a-multidisciplinary-approach-hooi-xians-smile-makeover-story

@@ -1,5 +1,6 @@
 ---
 title: "Smile Makeover: Do You Really Need Veneers?"
+draft: false
 date: 2026-07-15T02:48:34+08:00
 description: "Social media often makes smile makeovers look quick and effortless. In reality, cosmetic dentistry involves permanent decisions that should prioritise your…"
 image: "/uploads/spec-screenshot-2026-07-15-at-10-41-22-am.webp"

@@ -1,5 +1,6 @@
 ---
 title: "Why Do Dental Treatments Fail? (And When to See a Specialist)"
+draft: false
 date: 2026-04-14T12:25:22+08:00
 description: "Dental treatments may fail due to: 👉 You should see a dental specialist if your problem keeps coming back, does not improve, or involves complex treatment."
 image: "/uploads/spec-smilebay-32-scaled.webp"

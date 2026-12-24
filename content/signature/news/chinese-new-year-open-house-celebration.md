@@ -1,5 +1,6 @@
 ---
 title: "Chinese New Year Open House Celebration"
+draft: false
 date: 2024-02-19T03:06:58.371Z
 description: "The vibrant celebration at SmileBay Signature’s Chinese New Year Open House sealed the Year of the Dragon for an auspicious one, showcasing our dedication to…"
 image: "/uploads/sig-09ebfc57d323.webp"

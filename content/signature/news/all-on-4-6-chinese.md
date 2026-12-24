@@ -1,5 +1,6 @@
 ---
 title: "半口/全口种植 All On 4/6"
+draft: false
 date: 2025-02-11T11:55:23.550Z
 description: "如果您或您的家人正面临多颗牙齿缺失的困扰，请放心，我们为您提供专业的解决方案。…"
 image: "/uploads/sig-70437207928a.webp"

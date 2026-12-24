@@ -1,5 +1,6 @@
 ---
 title: "Digitising Dentistry with Our In-House Digital Dental Lab"
+draft: false
 date: 2023-07-12T02:45:07+08:00
 lastmod: 2025-03-28T10:02:24+08:00
 slug: digitising-dentistry-with-our-in-house-digital-dental-lab

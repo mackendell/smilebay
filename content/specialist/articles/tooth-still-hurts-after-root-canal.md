@@ -1,5 +1,6 @@
 ---
 title: "Tooth Still Hurts After Root Canal? Here’s Why."
+draft: false
 date: 2026-09-08T13:31:12+08:00
 description: "You’ve already had a root canal treatment, so why does the tooth still hurt? Some discomfort after RCT can be part of normal healing. However, pain that…"
 image: "/uploads/spec-5c88063b-95d8-4875-98aa-030b73ec7006.webp"

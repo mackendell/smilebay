@@ -1,5 +1,6 @@
 ---
 title: "How to Get a Brighter Smile With Teeth Whitening in Penang"
+draft: false
 date: 2025-05-14T12:00:00+08:00
 lastmod: 2026-12-20T22:16:22+08:00
 slug: teeth-whitening-penang

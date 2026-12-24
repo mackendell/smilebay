@@ -1,5 +1,6 @@
 ---
 title: "Holistic Approaches Designed For The Busy Professional"
+draft: false
 date: 2023-03-23T01:30:33+08:00
 lastmod: 2024-01-30T12:43:11+08:00
 slug: holistic-approaches-designed-for-the-busy-professional

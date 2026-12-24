@@ -1,5 +1,6 @@
 ---
 title: "SMILEfix: Welcome To The New Age Of Aesthetic Dentistry"
+draft: false
 date: 2022-10-14T07:06:57+08:00
 lastmod: 2024-01-30T13:43:21+08:00
 slug: smilefix-welcome-to-the-new-age-of-aesthetic-dentistry

@@ -1,5 +1,6 @@
 ---
 title: "Ready for a Smile Makeover? Here’s What to Expect in Penang"
+draft: false
 date: 2025-06-18T12:00:48+08:00
 lastmod: 2026-12-20T22:16:11+08:00
 slug: smile-makeover-penang

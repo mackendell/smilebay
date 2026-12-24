@@ -1,5 +1,6 @@
 ---
 title: "Same-Day Crowns: The Pinnacle of Convenience"
+draft: false
 date: 2023-08-02T08:37:31+08:00
 lastmod: 2024-01-31T16:31:36+08:00
 slug: same-day-crowns-the-pinnacle-of-convenience

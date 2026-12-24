@@ -1,5 +1,6 @@
 ---
 title: "What Are SEMCD Dentures — And Why They Feel More Secure Than Regular Dentures"
+draft: false
 date: 2025-07-17T12:00:50+08:00
 lastmod: 2025-08-13T11:36:24+08:00
 slug: semcd-dentures-penang

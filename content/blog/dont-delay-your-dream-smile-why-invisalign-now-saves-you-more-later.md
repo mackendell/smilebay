@@ -1,5 +1,6 @@
 ---
 title: "Don’t Delay Your Dream Smile: Why Invisalign Now Saves You More Later"
+draft: false
 date: 2025-10-15T12:00:17+08:00
 lastmod: 2025-08-13T17:20:35+08:00
 slug: dont-delay-your-dream-smile-why-invisalign-now-saves-you-more-later

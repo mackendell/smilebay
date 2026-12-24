@@ -1,5 +1,6 @@
 ---
 title: "Why Do My Gums Bleed When I Brush? 7 Possible Reasons"
+draft: false
 date: 2026-10-28T11:30:12+08:00
 lastmod: 2026-08-21T13:27:07+08:00
 slug: bleeding-gums-when-brushing-penang

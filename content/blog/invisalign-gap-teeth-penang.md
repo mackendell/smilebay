@@ -1,5 +1,6 @@
 ---
 title: "Can Invisalign Close Gaps Between Teeth? When Clear Aligners May Help."
+draft: false
 date: 2026-10-21T11:30:31+08:00
 lastmod: 2026-08-21T13:54:42+08:00
 slug: invisalign-gap-teeth-penang

@@ -1,5 +1,6 @@
 ---
 title: "Why Do Some Invisalign Patients Need Attachments and IPR?"
+draft: false
 date: 2026-09-09T11:30:45+08:00
 lastmod: 2026-08-19T13:23:24+08:00
 slug: invisalign-attachments-ipr-penang

@@ -1,5 +1,6 @@
 ---
 title: "Why Penang?"
+draft: false
 date: 2022-01-18T08:32:59+08:00
 lastmod: 2026-12-20T22:15:57+08:00
 slug: why-penang

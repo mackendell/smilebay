@@ -1,5 +1,6 @@
 ---
 title: "Veneer, Crown or Onlay? More Is Not Always Better"
+draft: false
 date: 2026-10-07T06:42:51+08:00
 description: "When improving your smile, more treatment doesn’t always mean a better result. Veneers, crowns and onlays can all create beautiful, long-lasting results — but…"
 image: "/uploads/spec-670078d2-3fe2-4867-93a1-2ff76bb0c93e.webp"

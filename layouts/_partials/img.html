@@ -1,6 +1,6 @@
 {{- /* One picture in several widths, so each screen downloads only the size it needs.
   src, alt, w (widest, default 1600), sizes (how wide it shows), eager (first thing on the page), later (a script loads it), class */ -}}
-{{- $i := resources.Get .src -}}
+{{- $i := partial "photo.html" .src -}}
 {{- $max := math.Min (.w | default 1600) $i.Width | int -}}
 {{- $set := slice -}}{{- $mid := "" -}}{{- $big := "" -}}
 {{- range slice 480 800 1200 1600 2000 $max -}}

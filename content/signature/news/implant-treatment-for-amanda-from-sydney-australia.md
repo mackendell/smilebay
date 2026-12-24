@@ -1,5 +1,6 @@
 ---
 title: "Implant Treatment for Amanda from Sunshine Coast, Australia"
+draft: false
 date: 2024-01-12T01:19:02.503Z
 description: "At SmileBay Signature, our patients are at the heart of everything we do. Recently, we had the chance to treat our loyal patient, Amanda, who visited us for a…"
 image: "/uploads/sig-0e58e9d86036.webp"

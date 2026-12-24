@@ -1,5 +1,6 @@
 ---
 title: "SmileBay Attends the World Clinical Laser Institute 2023 Asia-Pacific Symposium"
+draft: false
 date: 2023-10-16T02:39:40.017Z
 description: "Recently, our SmileBay dentists attended the World Clinical Laser Institute (WCLI) focusing on laser application in periodontology, implantology, endodontics,…"
 image: "/uploads/sig-39bd0283b847.webp"

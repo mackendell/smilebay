@@ -1,5 +1,6 @@
 ---
 title: "Stepping Up Elderly Oral Healthcare with Advanced Dental Implants"
+draft: false
 date: 2022-01-28T07:21:57+08:00
 lastmod: 2025-03-28T10:23:34+08:00
 slug: stepping-up-elderly-oral-healthcare-with-advanced-dental-implants
